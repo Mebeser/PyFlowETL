@@ -1,0 +1,528 @@
+2025-12-24 13:07:31,761 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:07:31,779 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:11:03,277 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:11:03,283 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:11:03,283 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:11:03,301 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:14:07,046 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:14:07,052 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:14:07,052 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:14:07,056 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:14:07,117 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:14:07,126 - ERROR - Load hatasý: 'Engine' object has no attribute 'cursor'
+2025-12-24 13:16:27,317 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:16:27,321 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:16:27,321 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:16:27,325 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:16:27,428 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:16:27,550 - ERROR - Load hatasý: 'Connection' object has no attribute 'cursor'
+2025-12-24 13:18:07,908 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:18:07,911 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:18:07,911 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:18:07,917 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:18:08,023 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:18:08,032 - ERROR - Load hatasý: 'Engine' object has no attribute 'cursor'
+2025-12-24 13:18:47,371 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:18:47,374 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:18:47,374 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:18:47,379 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:18:47,443 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:18:47,452 - ERROR - Load hatasý: 'Engine' object has no attribute 'cursor'
+2025-12-24 13:20:27,722 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:20:27,727 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:20:27,728 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:20:27,736 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:20:27,813 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:20:28,070 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi.
+2025-12-24 13:25:48,827 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:25:48,830 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:25:48,830 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:25:48,835 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:25:48,902 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:25:49,109 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi.
+2025-12-24 13:40:25,533 - INFO - \U0001f4c2 data/sales_data.csv dosyasýndan veri okunuyor...
+2025-12-24 13:40:25,537 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 5 satýr.
+2025-12-24 13:40:25,537 - INFO - \U0001f504 Veri dönüþüm iþlemi baþlatýldý...
+2025-12-24 13:40:25,544 - INFO - \u2705 Veri dönüþümü baþarýyla tamamlandý.
+2025-12-24 13:40:25,631 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý...
+2025-12-24 13:40:25,903 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi.
+2025-12-24 13:48:40,746 - INFO - ETL süreci baþlatýldý.
+2025-12-24 13:48:40,746 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 13:50:06,818 - INFO - ETL süreci baþlatýldý.
+2025-12-24 13:50:06,819 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 13:50:06,822 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 13:50:06,822 - INFO - Extract: products.csv okunuyor...
+2025-12-24 13:50:06,823 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 13:50:06,823 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 13:50:06,826 - INFO - Extract: 5 satýþ kaydý okundu.
+2025-12-24 13:50:06,826 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 13:50:06,830 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 13:50:06,831 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 13:50:06,832 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 13:50:06,833 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 13:50:06,857 - INFO - Transform: 5 satýþ kaydý dönüþtürüldü.
+2025-12-24 13:50:06,923 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 13:50:07,124 - ERROR - \u274c Load hatasý (dim_customers): (psycopg2.errors.DependentObjectsStillExist) HATA:  diðer nesnelerin ona baðlý olmasý nedeniyle dim_customers tablosu kaldýrýlamýyor
+DETAIL:  fact_sales tablosu üzerinde fact_sales_customer_id_fkey kýsýtlamasý, dim_customers tablosu nesnesine baðlýdýr
+HINT:  Baðlý nesneleri de kaldýrmak için DROP ... CASCADE kullanýn.
+
+[SQL: 
+DROP TABLE dim_customers]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-12-24 13:50:07,127 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 13:50:07,322 - ERROR - \u274c Load hatasý (dim_products): (psycopg2.errors.DependentObjectsStillExist) HATA:  diðer nesnelerin ona baðlý olmasý nedeniyle dim_products tablosu kaldýrýlamýyor
+DETAIL:  fact_sales tablosu üzerinde fact_sales_product_id_fkey kýsýtlamasý, dim_products tablosu nesnesine baðlýdýr
+HINT:  Baðlý nesneleri de kaldýrmak için DROP ... CASCADE kullanýn.
+
+[SQL: 
+DROP TABLE dim_products]
+(Background on this error at: https://sqlalche.me/e/20/2j85)
+2025-12-24 13:50:07,324 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 13:50:07,675 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 13:50:07,676 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 13:53:27,865 - INFO - ETL süreci baþlatýldý.
+2025-12-24 13:53:27,865 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 13:53:27,870 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 13:53:27,870 - INFO - Extract: products.csv okunuyor...
+2025-12-24 13:53:27,871 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 13:53:27,871 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 13:53:27,874 - INFO - Extract: 5 satýþ kaydý okundu.
+2025-12-24 13:53:27,874 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 13:53:27,876 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 13:53:27,876 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 13:53:27,877 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 13:53:27,878 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 13:53:27,893 - INFO - Transform: 5 satýþ kaydý dönüþtürüldü.
+2025-12-24 13:53:27,954 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 13:53:28,038 - ERROR - \u274c Load hatasý (dim_customers): Not an executable object: 'DROP TABLE IF EXISTS dim_customers CASCADE;'
+2025-12-24 13:53:28,039 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 13:53:28,124 - ERROR - \u274c Load hatasý (dim_products): Not an executable object: 'DROP TABLE IF EXISTS dim_products CASCADE;'
+2025-12-24 13:53:28,125 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 13:53:28,211 - ERROR - \u274c Load hatasý (fact_sales): Not an executable object: 'DROP TABLE IF EXISTS fact_sales CASCADE;'
+2025-12-24 13:53:28,211 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 13:55:10,595 - INFO - ETL süreci baþlatýldý.
+2025-12-24 13:55:10,596 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 13:55:10,600 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 13:55:10,600 - INFO - Extract: products.csv okunuyor...
+2025-12-24 13:55:10,601 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 13:55:10,601 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 13:55:10,603 - INFO - Extract: 5 satýþ kaydý okundu.
+2025-12-24 13:55:10,603 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 13:55:10,605 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 13:55:10,605 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 13:55:10,607 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 13:55:10,608 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 13:55:10,625 - INFO - Transform: 5 satýþ kaydý dönüþtürüldü.
+2025-12-24 13:55:10,712 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 13:55:10,838 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 13:55:10,840 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 13:55:10,959 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 13:55:10,960 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 13:55:11,061 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 13:55:11,062 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:02:46,947 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:02:46,947 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:02:46,951 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:02:46,951 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:02:46,953 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:02:46,953 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:02:46,954 - INFO - Extract: 5 satýþ kaydý okundu.
+2025-12-24 14:02:47,027 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:02:47,028 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:02:47,029 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:02:47,030 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:02:47,030 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:02:47,045 - INFO - Transform: 5 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:02:47,104 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:02:47,324 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:02:47,325 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:02:47,434 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:02:47,435 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 14:02:47,543 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 14:02:47,544 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:02:47,821 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:02:47,822 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:30:05,517 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:30:05,517 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:30:05,520 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:30:05,520 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:30:05,522 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:30:05,522 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:30:05,534 - INFO - Extract: 6 satýþ kaydý okundu.
+2025-12-24 14:30:05,611 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:30:05,612 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:30:05,613 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:30:05,614 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:30:05,614 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:30:05,633 - INFO - Transform: 6 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:30:05,723 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:30:06,019 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:30:06,021 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:30:06,247 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:30:06,361 - ERROR - \u274c Incremental Load hatasý (fact_sales): 'sale_id'
+2025-12-24 14:30:06,362 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:30:06,898 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:30:06,898 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:30:19,686 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:30:19,687 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:30:19,690 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:30:19,690 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:30:19,692 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:30:19,692 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:30:19,695 - INFO - Extract: 6 satýþ kaydý okundu.
+2025-12-24 14:30:19,776 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:30:19,778 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:30:19,778 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:30:19,780 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:30:19,780 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:30:19,795 - INFO - Transform: 6 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:30:19,863 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:30:20,099 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:30:20,100 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:30:20,286 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:30:20,375 - ERROR - \u274c Incremental Load hatasý (fact_sales): 'sale_id'
+2025-12-24 14:30:20,376 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:30:20,787 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:30:20,788 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:32:09,001 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:32:09,001 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:32:09,005 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:32:09,005 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:32:09,008 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:32:09,008 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:32:09,010 - INFO - Extract: 6 satýþ kaydý okundu.
+2025-12-24 14:32:09,077 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:32:09,078 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:32:09,079 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:32:09,081 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:32:09,081 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:32:09,100 - INFO - Transform: 6 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:32:09,174 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:32:09,399 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:32:09,400 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:32:09,587 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:32:09,682 - ERROR - \u274c Incremental Load hatasý (fact_sales): (psycopg2.errors.UndefinedTable) HATA:  "fact_sales" nesnesi mevcut deðil
+LINE 1: SELECT * FROM fact_sales
+                      ^
+
+[SQL: SELECT * FROM fact_sales]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-24 14:32:09,684 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:32:10,092 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:32:10,093 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:34:03,208 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:34:03,208 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:34:03,214 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:34:03,214 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:34:03,216 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:34:03,216 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:34:03,217 - INFO - Extract: 6 satýþ kaydý okundu.
+2025-12-24 14:34:03,292 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:34:03,294 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:34:03,295 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:34:03,296 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:34:03,296 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:34:03,306 - INFO - Transform: 6 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:34:03,388 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:34:03,592 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:34:03,594 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:34:03,791 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:34:03,793 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 14:34:03,973 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 14:34:03,974 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:34:04,390 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:34:04,390 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:34:36,177 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:34:36,177 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:34:36,181 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:34:36,182 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:34:36,184 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:34:36,184 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:34:36,197 - INFO - Extract: 7 satýþ kaydý okundu.
+2025-12-24 14:34:36,262 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:34:36,264 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:34:36,265 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:34:36,266 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:34:36,266 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:34:36,282 - INFO - Transform: 7 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:34:36,341 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:34:36,557 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:34:36,559 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:34:36,753 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:34:36,953 - ERROR - \u274c Incremental Load hatasý (fact_sales): 'sale_id'
+2025-12-24 14:34:36,954 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:34:37,348 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:34:37,349 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:40:29,747 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:40:29,747 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:40:29,751 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:40:29,751 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:40:29,752 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:40:29,752 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:40:29,754 - INFO - Extract: 7 satýþ kaydý okundu.
+2025-12-24 14:40:29,820 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:40:29,821 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:40:29,821 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:40:29,822 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:40:29,823 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:40:29,840 - INFO - Transform: 7 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:40:29,900 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:40:30,093 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:40:30,095 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:40:30,303 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:40:30,304 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 14:40:30,409 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 14:40:30,410 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:40:31,065 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:40:31,065 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:41:10,994 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:41:10,995 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:41:10,998 - INFO - Extract: 5 müþteri kaydý okundu.
+2025-12-24 14:41:10,998 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:41:11,000 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:41:11,000 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:41:11,015 - INFO - Extract: 8 satýþ kaydý okundu.
+2025-12-24 14:41:11,157 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:41:11,159 - INFO - Transform: 5 müþteri kaydý hazýrlandý.
+2025-12-24 14:41:11,159 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:41:11,160 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:41:11,160 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:41:11,176 - INFO - Transform: 8 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:41:11,236 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:41:11,452 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:41:11,453 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:41:11,635 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:41:11,836 - INFO - 1 yeni kayýt eklendi: fact_sales
+2025-12-24 14:41:11,837 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:41:12,227 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:41:12,228 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:42:04,934 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:42:04,935 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:42:04,950 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 14:42:04,950 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:42:04,952 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:42:04,952 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:42:04,954 - INFO - Extract: 8 satýþ kaydý okundu.
+2025-12-24 14:42:05,036 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:42:05,038 - INFO - Transform: 7 müþteri kaydý hazýrlandý.
+2025-12-24 14:42:05,038 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:42:05,039 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:42:05,039 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:42:05,054 - INFO - Transform: 8 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:42:05,118 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:42:05,382 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:42:05,383 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:42:05,567 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:42:05,664 - INFO - 1 yeni kayýt eklendi: fact_sales
+2025-12-24 14:42:05,665 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:42:06,138 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:42:06,139 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 14:49:00,440 - INFO - ETL süreci baþlatýldý.
+2025-12-24 14:49:00,441 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 14:49:00,444 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 14:49:00,444 - INFO - Extract: products.csv okunuyor...
+2025-12-24 14:49:00,446 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 14:49:00,446 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 14:49:00,460 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 14:49:00,594 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 14:49:00,596 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 14:49:00,597 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 14:49:00,598 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 14:49:00,598 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 14:49:00,628 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 14:49:00,727 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 14:49:01,139 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 14:49:01,141 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 14:49:01,350 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 14:49:01,456 - INFO - 2 yeni kayýt eklendi: fact_sales
+2025-12-24 14:49:01,459 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 14:49:01,910 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 14:49:01,911 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 15:01:40,785 - INFO - ETL süreci baþlatýldý.
+2025-12-24 15:01:40,786 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 15:01:40,788 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 15:01:40,789 - INFO - Extract: products.csv okunuyor...
+2025-12-24 15:01:40,790 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 15:01:40,790 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 15:01:40,792 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 15:01:40,873 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 15:01:40,874 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 15:01:40,875 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 15:01:40,876 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 15:01:40,877 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 15:01:40,890 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 15:01:40,951 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_customers
+2025-12-24 15:01:41,068 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 15:01:41,069 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_products
+2025-12-24 15:01:41,249 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 15:01:41,250 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: fact_sales
+2025-12-24 15:01:41,449 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: fact_sales
+2025-12-24 15:01:41,450 - INFO - \U0001f4e6 PostgreSQL'e veri yükleme baþlatýldý: dim_date
+2025-12-24 15:01:41,838 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 15:01:41,838 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-24 15:24:04,696 - INFO - \U0001f680 ETL süreci baþlatýldý.
+2025-12-24 15:24:04,697 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 15:24:04,701 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 15:24:04,701 - INFO - Extract: products.csv okunuyor...
+2025-12-24 15:24:04,703 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 15:24:04,703 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 15:24:04,706 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 15:24:04,802 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 15:24:04,805 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 15:24:04,805 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 15:24:04,807 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 15:24:04,808 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 15:24:04,830 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 15:24:05,024 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 15:24:05,147 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 15:24:05,487 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 15:26:53,706 - INFO - \U0001f680 ETL süreci baþlatýldý.
+2025-12-24 15:26:53,707 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 15:26:53,711 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 15:26:53,711 - INFO - Extract: products.csv okunuyor...
+2025-12-24 15:26:53,713 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 15:26:53,714 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 15:26:53,716 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 15:26:53,794 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 15:26:53,796 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 15:26:53,796 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 15:26:53,798 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 15:26:53,798 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 15:26:53,812 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 15:26:54,027 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 15:26:54,144 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 15:26:54,503 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 15:28:08,591 - INFO - \U0001f680 ETL süreci baþlatýldý.
+2025-12-24 15:28:08,591 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 15:28:08,594 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 15:28:08,594 - INFO - Extract: products.csv okunuyor...
+2025-12-24 15:28:08,595 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 15:28:08,596 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 15:28:08,597 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 15:28:08,676 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 15:28:08,679 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 15:28:08,680 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 15:28:08,685 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 15:28:08,685 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 15:28:08,703 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 15:28:08,997 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 15:28:09,213 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 15:28:09,576 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 15:28:09,679 - INFO - 9 yeni kayýt eklendi: fact_sales
+2025-12-24 15:28:09,680 - INFO - \u2705 ETL süreci baþarýyla tamamlandý.
+2025-12-24 16:13:11,614 - INFO - \U0001f680 ETL süreci baþlatýldý.
+2025-12-24 16:13:11,615 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 16:13:11,618 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 16:13:11,618 - INFO - Extract: products.csv okunuyor...
+2025-12-24 16:13:11,619 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 16:13:11,619 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 16:13:11,621 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 16:13:11,709 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 16:13:11,713 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 16:13:11,714 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 16:13:11,715 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 16:13:11,716 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 16:13:11,737 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 16:13:11,949 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 16:13:12,061 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 16:13:12,474 - ERROR - \u274c Load hatasý (dim_date): (psycopg2.errors.UndefinedColumn) HATA:  "date_id" kolonu "dim_date" tablosunda mevcut deðil
+
+[SQL: ALTER TABLE dim_date ADD PRIMARY KEY (date_id);]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-24 16:13:12,620 - INFO - 9 yeni kayýt eklendi: fact_sales
+2025-12-24 16:13:12,622 - INFO - \u2705 ETL süreci baþarýyla tamamlandý.
+2025-12-24 16:18:17,471 - INFO - \U0001f680 ETL süreci baþlatýldý.
+2025-12-24 16:18:17,471 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 16:18:17,484 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 16:18:17,484 - INFO - Extract: products.csv okunuyor...
+2025-12-24 16:18:17,486 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 16:18:17,486 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 16:18:17,491 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 16:18:17,491 - INFO - Transform: Dim_Date tablosu oluþturuluyor...
+2025-12-24 16:18:17,543 - INFO - Transform: Dim_Date tablosu oluþturuldu (4018 satýr).
+2025-12-24 16:18:17,551 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 16:18:17,553 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 16:18:17,554 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 16:18:17,556 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 16:18:17,557 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 16:18:17,574 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 16:18:17,804 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customers
+2025-12-24 16:18:17,918 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_products
+2025-12-24 16:18:18,400 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 16:18:18,498 - INFO - \u2705 ETL süreci baþarýyla tamamlandý.
+2025-12-24 16:34:19,221 - INFO - ETL süreci baþlatýldý.
+2025-12-24 16:34:19,222 - INFO - Extract: customers.csv okunuyor...
+2025-12-24 16:34:19,225 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-24 16:34:19,225 - INFO - Extract: products.csv okunuyor...
+2025-12-24 16:34:19,227 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-24 16:34:19,227 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-24 16:34:19,230 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-24 16:34:19,230 - INFO - Transform: Dim_Date tablosu oluþturuluyor...
+2025-12-24 16:34:19,274 - INFO - Transform: Dim_Date tablosu oluþturuldu (4018 satýr).
+2025-12-24 16:34:19,287 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-24 16:34:19,289 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-24 16:34:19,289 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-24 16:34:19,291 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-24 16:34:19,291 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-24 16:34:19,311 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-24 16:34:19,509 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customer
+2025-12-24 16:34:19,625 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_product
+2025-12-24 16:34:19,974 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-24 16:34:20,083 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-25 13:08:06,021 - INFO - ETL süreci baþlatýldý.
+2025-12-25 13:08:06,022 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:08:06,039 - INFO - Extract: 7 müþteri kaydý okundu.
+2025-12-25 13:08:06,039 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:08:06,052 - INFO - Extract: 5 ürün kaydý okundu.
+2025-12-25 13:08:06,052 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:08:06,067 - INFO - Extract: 9 satýþ kaydý okundu.
+2025-12-25 13:08:06,067 - INFO - Transform: Dim_Date tablosu oluþturuluyor...
+2025-12-25 13:08:06,119 - INFO - Transform: Dim_Date tablosu oluþturuldu (4018 satýr).
+2025-12-25 13:08:06,120 - INFO - \U0001f50d Data Quality Kontrolü Baþlatýldý: customers
+2025-12-25 13:08:06,129 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:08:06,129 - INFO - \U0001f50d Data Quality Kontrolü Baþlatýldý: products
+2025-12-25 13:08:06,131 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:08:06,132 - INFO - \U0001f50d Data Quality Kontrolü Baþlatýldý: sales
+2025-12-25 13:08:06,141 - INFO - \u2705 sales verisi Data Quality testinden geçti.
+2025-12-25 13:08:06,154 - INFO - Transform: Customers verisi dönüþtürülüyor...
+2025-12-25 13:08:06,157 - INFO - Transform: 9 müþteri kaydý hazýrlandý.
+2025-12-25 13:08:06,158 - INFO - Transform: Products verisi dönüþtürülüyor...
+2025-12-25 13:08:06,159 - INFO - Transform: 5 ürün kaydý hazýrlandý.
+2025-12-25 13:08:06,160 - INFO - Transform: Sales verisi dönüþtürülüyor...
+2025-12-25 13:08:06,177 - INFO - Transform: 9 satýþ kaydý dönüþtürüldü.
+2025-12-25 13:08:06,602 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:08:06,838 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:08:07,137 - INFO - \u2705 Veri baþarýyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:08:07,332 - INFO - ETL süreci baþarýyla tamamlandý.
+2025-12-26 15:01:12,957 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasýndan veri okunuyor...
+2025-12-26 15:01:16,795 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 1000000 satýr.
+2025-12-26 15:01:16,878 - INFO - Transform: dim_store hazýrlanýyor...
+2025-12-26 15:01:17,146 - INFO - \u2705 60 maðaza kaydý oluþturuldu.
+2025-12-26 15:01:17,543 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "store_id" kolonu "dim_store" tablosunda mevcut deðil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_store ADD PRIMARY KEY (store_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satýr, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_store' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_store ADD PRIMARY KEY (store_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-26 15:01:17,544 - INFO - \u2705 Full load tamamlandý: dim_store (60 satýr, 0.04 sn)
+2025-12-26 15:30:43,184 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasýndan veri okunuyor...
+2025-12-26 15:30:46,701 - INFO - \u2705 CSV veri baþarýyla okundu. Toplam 1000000 satýr.
+2025-12-26 15:30:46,787 - INFO - Transform: dim_store hazýrlanýyor...
+2025-12-26 15:30:47,050 - INFO - \u2705 60 maðaza kaydý oluþturuldu.
+2025-12-26 15:30:47,380 - ERROR - \u274c Load hatasý (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "store_id" kolonu "dim_store" tablosunda mevcut deðil
+
+[SQL: 
+                    ALTER TABLE public.dim_store
+                    ADD PRIMARY KEY (store_id);
+                ]
+(Background on this error at: https://sqlalche.me/e/20/f405)

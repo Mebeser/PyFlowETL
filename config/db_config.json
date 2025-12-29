@@ -1,0 +1,9 @@
+{
+    "postgresql": {
+        "host": "localhost",
+        "port": 5432,
+        "database": "etl_dw",
+        "user": "postgres",
+        "password": "Gfbmeric19931907"
+    }
+}

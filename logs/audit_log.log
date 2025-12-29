@@ -1,0 +1,1724 @@
+2025-12-25 13:22:30,234 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:22:30,401 - INFO - Audit tablosu kontrol edildi / oluşturuldu.
+2025-12-25 13:22:30,402 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:22:30,405 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:22:30,405 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:22:30,406 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:22:30,406 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:22:30,408 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:22:30,408 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:22:30,440 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:22:30,441 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:22:30,443 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:22:30,443 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:22:30,445 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:22:30,445 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:22:30,452 - INFO - \u2705 sales verisi Data Quality testinden geçti.
+2025-12-25 13:22:30,462 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 13:22:30,464 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 13:22:30,464 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 13:22:30,466 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 13:22:30,466 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 13:22:30,482 - INFO - Transform: 9 satış kaydı dönüştürüldü.
+2025-12-25 13:22:30,659 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:22:30,856 - INFO - Audit log eklendi: dim_customers | SUCCESS
+2025-12-25 13:22:30,961 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:22:31,175 - INFO - Audit log eklendi: dim_products | SUCCESS
+2025-12-25 13:22:31,456 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:22:31,676 - INFO - Audit log eklendi: dim_date | SUCCESS
+2025-12-25 13:22:31,971 - INFO - Audit log eklendi: fact_sale | SUCCESS
+2025-12-25 13:22:31,971 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 13:27:18,298 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:27:18,494 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 13:27:18,494 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:27:18,497 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:27:18,498 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:27:18,499 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:27:18,499 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:27:18,501 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:27:18,501 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:27:18,535 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:27:18,535 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:27:18,537 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:27:18,537 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:27:18,539 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:27:18,539 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:27:18,545 - INFO - \u2705 sales verisi Data Quality testinden geçti.
+2025-12-25 13:27:18,555 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 13:27:18,557 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 13:27:18,558 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 13:27:18,559 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 13:27:18,559 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 13:27:18,572 - INFO - Transform: 9 satış kaydı dönüştürüldü.
+2025-12-25 13:27:18,800 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:27:18,884 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.23 sn
+2025-12-25 13:27:18,989 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:27:19,075 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.10 sn
+2025-12-25 13:27:19,358 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:27:19,540 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.28 sn
+2025-12-25 13:27:19,861 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.08 sn
+2025-12-25 13:27:19,862 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 13:43:43,454 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:43:43,624 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 13:43:43,624 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:43:43,628 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:43:43,628 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:43:43,630 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:43:43,630 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:43:43,648 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:43:43,648 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:43:43,701 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:43:43,702 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:43:43,902 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:43:43,902 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:43:43,988 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:43:43,989 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:43:43,991 - WARNING - 1 negatif değer tespit edildi: quantity (sales).
+2025-12-25 13:48:37,387 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:48:37,532 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 13:48:37,532 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:48:37,535 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:48:37,535 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:48:37,538 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:48:37,538 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:48:37,540 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:48:37,540 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:48:37,573 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:48:37,573 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:48:37,661 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:48:37,661 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:48:37,770 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:48:37,770 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:48:37,773 - WARNING - 1 negatif değer tespit edildi: quantity (sales).
+2025-12-25 13:48:37,783 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_sales_20251225_134837.csv
+2025-12-25 13:48:37,879 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 13:48:37,881 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 13:48:37,882 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 13:48:37,883 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 13:48:37,884 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 13:48:37,897 - INFO - Transform: 8 satış kaydı dönüştürüldü.
+2025-12-25 13:48:38,038 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:48:38,131 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.14 sn
+2025-12-25 13:48:38,345 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:48:38,546 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.21 sn
+2025-12-25 13:48:38,972 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:48:39,061 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.43 sn
+2025-12-25 13:48:39,334 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn
+2025-12-25 13:48:39,334 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 13:53:38,762 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:53:39,028 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 13:53:39,028 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:53:39,031 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:53:39,031 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:53:39,032 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:53:39,033 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:53:39,034 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:53:39,034 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:53:39,064 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:53:39,065 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:53:39,067 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:53:39,273 - INFO - customers için DQ Issues 0 olarak kaydedildi.
+2025-12-25 13:53:39,274 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:53:39,276 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:53:39,459 - INFO - products için DQ Issues 0 olarak kaydedildi.
+2025-12-25 13:53:39,459 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:53:39,462 - WARNING - 1 negatif değer tespit edildi: quantity (sales).
+2025-12-25 13:53:39,470 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_sales_20251225_135339.csv
+2025-12-25 13:53:39,675 - INFO - sales için DQ Issues 1 olarak kaydedildi.
+2025-12-25 13:53:39,681 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 13:53:39,682 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 13:53:39,682 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 13:53:39,684 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 13:53:39,685 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 13:53:39,695 - INFO - Transform: 8 satış kaydı dönüştürüldü.
+2025-12-25 13:53:39,810 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:53:40,002 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.11 sn
+2025-12-25 13:53:40,106 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:53:40,189 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.10 sn
+2025-12-25 13:53:40,514 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:53:40,607 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.32 sn
+2025-12-25 13:53:40,911 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.10 sn
+2025-12-25 13:53:40,911 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 13:59:14,619 - INFO - ETL süreci başlatıldı.
+2025-12-25 13:59:14,774 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 13:59:14,775 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 13:59:14,777 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 13:59:14,778 - INFO - Extract: products.csv okunuyor...
+2025-12-25 13:59:14,779 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 13:59:14,779 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 13:59:14,780 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 13:59:14,781 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 13:59:14,816 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 13:59:14,817 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 13:59:14,819 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 13:59:14,903 - INFO - customers için DQ Issues 0 olarak kaydedildi.
+2025-12-25 13:59:14,903 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 13:59:14,905 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 13:59:14,990 - INFO - products için DQ Issues 0 olarak kaydedildi.
+2025-12-25 13:59:14,991 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 13:59:14,994 - WARNING - 1 negatif değer tespit edildi: quantity (sales).
+2025-12-25 13:59:15,003 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_sales_20251225_135914.csv
+2025-12-25 13:59:15,093 - INFO - sales için DQ Issues 1 olarak kaydedildi.
+2025-12-25 13:59:15,101 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 13:59:15,102 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 13:59:15,103 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 13:59:15,105 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 13:59:15,105 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 13:59:15,117 - INFO - Transform: 8 satış kaydı dönüştürüldü.
+2025-12-25 13:59:15,229 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 13:59:15,308 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.11 sn | run_id=17
+2025-12-25 13:59:15,414 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 13:59:15,618 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.11 sn | run_id=18
+2025-12-25 13:59:15,932 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 13:59:16,111 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.31 sn | run_id=19
+2025-12-25 13:59:16,396 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=20
+2025-12-25 13:59:16,397 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 14:05:53,007 - INFO - ETL süreci başlatıldı.
+2025-12-25 14:05:53,286 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 14:05:53,286 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 14:05:53,289 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 14:05:53,289 - INFO - Extract: products.csv okunuyor...
+2025-12-25 14:05:53,290 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 14:05:53,290 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 14:05:53,293 - INFO - Extract: 9 satış kaydı okundu.
+2025-12-25 14:05:53,293 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 14:05:53,340 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 14:05:53,340 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: customers
+2025-12-25 14:05:53,343 - INFO - \u2705 customers verisi Data Quality testinden geçti.
+2025-12-25 14:05:53,523 - INFO - customers için DQ Issues 0 olarak kaydedildi.
+2025-12-25 14:05:53,524 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: products
+2025-12-25 14:05:53,525 - INFO - \u2705 products verisi Data Quality testinden geçti.
+2025-12-25 14:05:53,608 - INFO - products için DQ Issues 0 olarak kaydedildi.
+2025-12-25 14:05:53,609 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: sales
+2025-12-25 14:05:53,611 - WARNING - 1 negatif değer tespit edildi: quantity (sales).
+2025-12-25 14:05:53,619 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_sales_20251225_140553.csv
+2025-12-25 14:05:53,702 - INFO - sales için DQ Issues 1 olarak kaydedildi.
+2025-12-25 14:05:53,708 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 14:05:53,710 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 14:05:53,711 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 14:05:53,712 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 14:05:53,712 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 14:05:53,726 - INFO - Transform: 8 satış kaydı dönüştürüldü.
+2025-12-25 14:05:53,844 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 14:05:53,927 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.12 sn | run_id=21
+2025-12-25 14:05:54,034 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 14:05:54,228 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.11 sn | run_id=22
+2025-12-25 14:05:54,691 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 14:05:54,773 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.46 sn | run_id=23
+2025-12-25 14:05:54,939 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.08 sn | run_id=24
+2025-12-25 14:05:54,939 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 14:28:05,512 - INFO - ETL süreci başlatıldı.
+2025-12-25 14:28:05,683 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 14:28:05,683 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 14:28:05,686 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 14:28:05,686 - INFO - Extract: products.csv okunuyor...
+2025-12-25 14:28:05,687 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 14:28:05,688 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 14:28:05,701 - INFO - Extract: 10 satış kaydı okundu.
+2025-12-25 14:28:05,701 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 14:28:05,742 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 14:28:05,743 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customers
+2025-12-25 14:28:05,746 - INFO - \u2705 dim_customers verisi Data Quality testinden geçti.
+2025-12-25 14:28:05,747 - WARNING - \u26a0\ufe0f dim_customers: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:28:05,747 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_products
+2025-12-25 14:28:05,749 - INFO - \u2705 dim_products verisi Data Quality testinden geçti.
+2025-12-25 14:28:05,749 - WARNING - \u26a0\ufe0f dim_products: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:28:05,749 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sales
+2025-12-25 14:28:05,752 - WARNING - 1 negatif değer tespit edildi: quantity (fact_sales).
+2025-12-25 14:28:05,762 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sales_20251225_142805.csv
+2025-12-25 14:28:05,763 - WARNING - \u26a0\ufe0f fact_sales: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:28:05,774 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 14:28:05,777 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 14:28:05,777 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 14:28:05,779 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 14:28:05,779 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 14:28:05,795 - INFO - Transform: 9 satış kaydı dönüştürüldü.
+2025-12-25 14:28:05,923 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customers
+2025-12-25 14:28:06,005 - INFO - \U0001f4ca Audit log eklendi: dim_customers | SUCCESS | 0.13 sn | run_id=25
+2025-12-25 14:28:06,090 - INFO - \u2705 DQ issues updated for run_id=25: 0
+2025-12-25 14:28:06,193 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_products
+2025-12-25 14:28:06,275 - INFO - \U0001f4ca Audit log eklendi: dim_products | SUCCESS | 0.10 sn | run_id=26
+2025-12-25 14:28:06,357 - INFO - \u2705 DQ issues updated for run_id=26: 0
+2025-12-25 14:28:06,656 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 14:28:06,738 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.30 sn | run_id=27
+2025-12-25 14:28:06,817 - INFO - \u2705 DQ issues updated for run_id=27: 0
+2025-12-25 14:28:07,108 - INFO - \U0001f4ca Audit log eklendi: fact_sales | SUCCESS | 0.21 sn | run_id=28
+2025-12-25 14:28:07,314 - INFO - \u2705 DQ issues updated for run_id=28: 0
+2025-12-25 14:28:07,315 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 14:37:45,118 - INFO - ETL süreci başlatıldı.
+2025-12-25 14:37:45,418 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 14:37:45,419 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 14:37:45,423 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 14:37:45,423 - INFO - Extract: products.csv okunuyor...
+2025-12-25 14:37:45,426 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 14:37:45,426 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 14:37:45,429 - INFO - Extract: 10 satış kaydı okundu.
+2025-12-25 14:37:45,429 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 14:37:45,487 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 14:37:45,497 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-25 14:37:45,500 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-25 14:37:45,501 - WARNING - \u26a0\ufe0f dim_customer: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:37:45,502 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-25 14:37:45,505 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-25 14:37:45,505 - WARNING - \u26a0\ufe0f dim_product: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:37:45,505 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-25 14:37:45,508 - WARNING - 1 negatif değer tespit edildi: quantity (fact_sale).
+2025-12-25 14:37:45,518 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251225_143745.csv
+2025-12-25 14:37:45,519 - WARNING - \u26a0\ufe0f fact_sale: run_id bulunamadı, DQ sonucu audit’e yazılamadı.
+2025-12-25 14:37:45,529 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 14:37:45,531 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 14:37:45,531 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 14:37:45,533 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 14:37:45,533 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 14:37:45,545 - INFO - Transform: 9 satış kaydı dönüştürüldü.
+2025-12-25 14:37:45,664 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_customer
+2025-12-25 14:37:45,751 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.12 sn | run_id=29
+2025-12-25 14:37:45,968 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_product
+2025-12-25 14:37:46,054 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.22 sn | run_id=30
+2025-12-25 14:37:46,472 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 14:37:46,554 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.42 sn | run_id=31
+2025-12-25 14:37:46,829 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=32
+2025-12-25 14:37:46,830 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 15:08:48,251 - INFO - ETL süreci başlatıldı.
+2025-12-25 15:08:48,518 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 15:08:48,518 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 15:08:48,522 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 15:08:48,522 - INFO - Extract: products.csv okunuyor...
+2025-12-25 15:08:48,523 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 15:08:48,523 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 15:08:48,525 - INFO - Extract: 10 satış kaydı okundu.
+2025-12-25 15:08:48,526 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 15:08:48,558 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 15:08:48,665 - ERROR - \u274c Load hatası (dim_customer): (psycopg2.errors.UndefinedColumn) HATA:  "customer_id" kolonu "dim_customer" tablosunda mevcut değil
+
+[SQL: ALTER TABLE dim_customer ADD PRIMARY KEY (customer_id);]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:08:48,849 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.11 sn | run_id=33
+2025-12-25 15:08:48,851 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-25 15:08:48,854 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-25 15:08:48,939 - INFO - \u2705 DQ Issues güncellendi | run_id=33 | dq_issues=0
+2025-12-25 15:08:48,942 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:08:49,153 - ERROR - \u274c Load hatası (dim_product): (psycopg2.errors.UndefinedColumn) HATA:  "product_id" kolonu "dim_product" tablosunda mevcut değil
+
+[SQL: ALTER TABLE dim_product ADD PRIMARY KEY (product_id);]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:08:49,237 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.21 sn | run_id=34
+2025-12-25 15:08:49,241 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-25 15:08:49,244 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-25 15:08:49,326 - INFO - \u2705 DQ Issues güncellendi | run_id=34 | dq_issues=0
+2025-12-25 15:08:49,327 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:08:49,725 - INFO - \u2705 Veri başarıyla PostgreSQL'e yüklendi: dim_date
+2025-12-25 15:08:49,807 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.40 sn | run_id=35
+2025-12-25 15:08:49,811 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-25 15:08:49,813 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-25 15:08:50,072 - INFO - \u2705 DQ Issues güncellendi | run_id=35 | dq_issues=0
+2025-12-25 15:08:50,075 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:08:50,087 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 15:08:50,089 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 15:08:50,089 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 15:08:50,092 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 15:08:50,092 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 15:08:50,107 - INFO - Transform: 10 satış kaydı dönüştürüldü.
+2025-12-25 15:08:50,207 - INFO - 1 yeni kayıt eklendi: fact_sale
+2025-12-25 15:08:50,290 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.10 sn | run_id=36
+2025-12-25 15:08:50,293 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-25 15:08:50,296 - WARNING - 1 negatif değer tespit edildi: quantity (fact_sale).
+2025-12-25 15:08:50,301 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251225_150850.csv
+2025-12-25 15:08:50,383 - INFO - \u2705 DQ Issues güncellendi | run_id=36 | dq_issues=1
+2025-12-25 15:08:50,387 - INFO - fact_sale için DQ Issues 1 olarak audit tablosuna işlendi.
+2025-12-25 15:08:50,388 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 15:19:01,661 - INFO - ETL süreci başlatıldı.
+2025-12-25 15:19:01,941 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 15:19:01,941 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 15:19:01,944 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 15:19:01,944 - INFO - Extract: products.csv okunuyor...
+2025-12-25 15:19:01,946 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 15:19:01,946 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 15:19:01,948 - INFO - Extract: 10 satış kaydı okundu.
+2025-12-25 15:19:01,949 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 15:19:01,991 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 15:19:02,139 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_customer): (psycopg2.errors.UndefinedColumn) HATA:  "customer_id" kolonu "dim_customer" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_customer ADD PRIMARY KEY (customer_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_customer' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_customer ADD PRIMARY KEY (customer_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:19:02,139 - INFO - \u2705 Full load tamamlandı: dim_customer (7 satır, 0.05 sn)
+2025-12-25 15:19:02,240 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.15 sn | run_id=37
+2025-12-25 15:19:02,243 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-25 15:19:02,245 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-25 15:19:02,354 - INFO - \u2705 DQ Issues güncellendi | run_id=37 | dq_issues=0
+2025-12-25 15:19:02,356 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:19:02,577 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_product): (psycopg2.errors.UndefinedColumn) HATA:  "product_id" kolonu "dim_product" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_product ADD PRIMARY KEY (product_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_product' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_product ADD PRIMARY KEY (product_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:19:02,578 - INFO - \u2705 Full load tamamlandı: dim_product (5 satır, 0.04 sn)
+2025-12-25 15:19:02,672 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.22 sn | run_id=38
+2025-12-25 15:19:02,675 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-25 15:19:02,677 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-25 15:19:02,771 - INFO - \u2705 DQ Issues güncellendi | run_id=38 | dq_issues=0
+2025-12-25 15:19:02,774 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:19:03,108 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.25 sn)
+2025-12-25 15:19:03,306 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.34 sn | run_id=39
+2025-12-25 15:19:03,309 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-25 15:19:03,311 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-25 15:19:03,510 - INFO - \u2705 DQ Issues güncellendi | run_id=39 | dq_issues=0
+2025-12-25 15:19:03,513 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:19:03,524 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 15:19:03,527 - INFO - Transform: 9 müşteri kaydı hazırlandı.
+2025-12-25 15:19:03,527 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 15:19:03,529 - INFO - Transform: 5 ürün kaydı hazırlandı.
+2025-12-25 15:19:03,529 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 15:19:03,546 - INFO - Transform: 10 satış kaydı dönüştürüldü.
+2025-12-25 15:19:03,751 - INFO - Yeni kayıt bulunamadı: fact_sale
+2025-12-25 15:19:03,751 - INFO - \u2705 Incremental load tamamlandı: fact_sale (0.01 sn)
+2025-12-25 15:19:03,839 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.21 sn | run_id=40
+2025-12-25 15:19:03,843 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-25 15:19:03,846 - WARNING - 1 negatif değer tespit edildi: quantity (fact_sale).
+2025-12-25 15:19:03,852 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251225_151903.csv
+2025-12-25 15:19:03,952 - INFO - \u2705 DQ Issues güncellendi | run_id=40 | dq_issues=1
+2025-12-25 15:19:03,956 - INFO - fact_sale için DQ Issues 1 olarak audit tablosuna işlendi.
+2025-12-25 15:19:03,956 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 15:20:27,147 - INFO - ETL süreci başlatıldı.
+2025-12-25 15:20:27,319 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 15:20:27,320 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 15:20:27,323 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 15:20:27,323 - INFO - Extract: products.csv okunuyor...
+2025-12-25 15:20:27,324 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 15:20:27,324 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 15:20:27,342 - INFO - Extract: 12 satış kaydı okundu.
+2025-12-25 15:20:27,342 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 15:20:27,399 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 15:20:27,521 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_customer): (psycopg2.errors.UndefinedColumn) HATA:  "customer_id" kolonu "dim_customer" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_customer ADD PRIMARY KEY (customer_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_customer' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_customer ADD PRIMARY KEY (customer_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:20:27,522 - INFO - \u2705 Full load tamamlandı: dim_customer (7 satır, 0.04 sn)
+2025-12-25 15:20:27,596 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.12 sn | run_id=41
+2025-12-25 15:20:27,598 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-25 15:20:27,600 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-25 15:20:27,791 - INFO - \u2705 DQ Issues güncellendi | run_id=41 | dq_issues=0
+2025-12-25 15:20:27,795 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:20:28,066 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_product): (psycopg2.errors.UndefinedColumn) HATA:  "product_id" kolonu "dim_product" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_product ADD PRIMARY KEY (product_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_product' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_product ADD PRIMARY KEY (product_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-25 15:20:28,067 - INFO - \u2705 Full load tamamlandı: dim_product (5 satır, 0.06 sn)
+2025-12-25 15:20:28,255 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.27 sn | run_id=42
+2025-12-25 15:20:28,259 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-25 15:20:28,260 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-25 15:20:28,442 - INFO - \u2705 DQ Issues güncellendi | run_id=42 | dq_issues=0
+2025-12-25 15:20:28,445 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:20:28,843 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.22 sn)
+2025-12-25 15:20:29,053 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.41 sn | run_id=43
+2025-12-25 15:20:29,056 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-25 15:20:29,057 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-25 15:20:29,265 - INFO - \u2705 DQ Issues güncellendi | run_id=43 | dq_issues=0
+2025-12-25 15:20:29,269 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:20:29,281 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 15:20:29,282 - INFO - Transform: 10 müşteri kaydı hazırlandı.
+2025-12-25 15:20:29,283 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 15:20:29,285 - INFO - Transform: 6 ürün kaydı hazırlandı.
+2025-12-25 15:20:29,285 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 15:20:29,303 - INFO - Transform: 12 satış kaydı dönüştürüldü.
+2025-12-25 15:20:29,495 - INFO - 2 yeni kayıt eklendi: fact_sale
+2025-12-25 15:20:29,496 - INFO - \u2705 Incremental load tamamlandı: fact_sale (0.01 sn)
+2025-12-25 15:20:29,578 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.20 sn | run_id=44
+2025-12-25 15:20:29,581 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-25 15:20:29,584 - WARNING - 2 negatif değer tespit edildi: quantity (fact_sale).
+2025-12-25 15:20:29,587 - INFO - \u274c 2 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251225_152029.csv
+2025-12-25 15:20:29,663 - INFO - \u2705 DQ Issues güncellendi | run_id=44 | dq_issues=2
+2025-12-25 15:20:29,666 - INFO - fact_sale için DQ Issues 2 olarak audit tablosuna işlendi.
+2025-12-25 15:20:29,666 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-25 15:48:03,825 - INFO - ETL süreci başlatıldı.
+2025-12-25 15:48:04,028 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-25 15:48:04,120 - INFO - \u2705 Reject tablosu kontrol edildi / oluşturuldu.
+2025-12-25 15:48:04,120 - INFO - Extract: customers.csv okunuyor...
+2025-12-25 15:48:04,125 - INFO - Extract: 7 müşteri kaydı okundu.
+2025-12-25 15:48:04,125 - INFO - Extract: products.csv okunuyor...
+2025-12-25 15:48:04,128 - INFO - Extract: 5 ürün kaydı okundu.
+2025-12-25 15:48:04,128 - INFO - Extract: sales_raw.csv okunuyor...
+2025-12-25 15:48:04,130 - INFO - Extract: 12 satış kaydı okundu.
+2025-12-25 15:48:04,131 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-25 15:48:04,165 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-25 15:48:04,175 - INFO - Transform: Customers verisi dönüştürülüyor...
+2025-12-25 15:48:04,176 - INFO - Transform: 10 müşteri kaydı hazırlandı.
+2025-12-25 15:48:04,177 - INFO - Transform: Products verisi dönüştürülüyor...
+2025-12-25 15:48:04,179 - INFO - Transform: 6 ürün kaydı hazırlandı.
+2025-12-25 15:48:04,179 - INFO - Transform: Sales verisi dönüştürülüyor...
+2025-12-25 15:48:04,198 - INFO - Transform: 12 satış kaydı dönüştürüldü.
+2025-12-25 15:48:04,475 - INFO - \u2705 Full load tamamlandı: dim_customer (10 satır, 0.08 sn)
+2025-12-25 15:48:04,561 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.28 sn | run_id=45
+2025-12-25 15:48:04,564 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-25 15:48:04,567 - WARNING - 3 boş değerli satır tespit edildi (dim_customer).
+2025-12-25 15:48:04,572 - INFO - \u274c 3 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_dim_customer_20251225_154804.csv
+2025-12-25 15:48:04,658 - INFO - \u274c 3 kayıt SQL reject tablosuna eklendi: dim_customer
+2025-12-25 15:48:04,658 - INFO - \u274c 3 kayıt SQL reject tablosuna kaydedildi (dim_customer)
+2025-12-25 15:48:04,842 - INFO - \u2705 DQ Issues güncellendi | run_id=45 | dq_issues=3
+2025-12-25 15:48:04,846 - INFO - dim_customer için DQ Issues 3 olarak audit tablosuna işlendi.
+2025-12-25 15:48:04,846 - INFO - \U0001f4cb dim_customer DQ Özeti: 3 boş değerli satır
+2025-12-25 15:48:04,962 - INFO - \u2705 Full load tamamlandı: dim_product (6 satır, 0.03 sn)
+2025-12-25 15:48:05,049 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.12 sn | run_id=46
+2025-12-25 15:48:05,052 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-25 15:48:05,055 - WARNING - 1 boş değerli satır tespit edildi (dim_product).
+2025-12-25 15:48:05,058 - INFO - \u274c 1 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_dim_product_20251225_154805.csv
+2025-12-25 15:48:05,150 - INFO - \u274c 1 kayıt SQL reject tablosuna eklendi: dim_product
+2025-12-25 15:48:05,150 - INFO - \u274c 1 kayıt SQL reject tablosuna kaydedildi (dim_product)
+2025-12-25 15:48:05,236 - INFO - \u2705 DQ Issues güncellendi | run_id=46 | dq_issues=1
+2025-12-25 15:48:05,239 - INFO - dim_product için DQ Issues 1 olarak audit tablosuna işlendi.
+2025-12-25 15:48:05,239 - INFO - \U0001f4cb dim_product DQ Özeti: 1 boş değerli satır
+2025-12-25 15:48:05,539 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.22 sn)
+2025-12-25 15:48:05,737 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.31 sn | run_id=47
+2025-12-25 15:48:05,739 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-25 15:48:05,742 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-25 15:48:05,957 - INFO - \u2705 DQ Issues güncellendi | run_id=47 | dq_issues=0
+2025-12-25 15:48:05,961 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-25 15:48:06,054 - INFO - Yeni kayıt bulunamadı: fact_sale
+2025-12-25 15:48:06,054 - INFO - \u2705 Incremental load tamamlandı: fact_sale (0.01 sn)
+2025-12-25 15:48:06,239 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=48
+2025-12-25 15:48:06,243 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-25 15:48:06,246 - WARNING - 2 negatif değer tespit edildi: quantity (fact_sale).
+2025-12-25 15:48:06,249 - INFO - \u274c 2 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251225_154806.csv
+2025-12-25 15:48:06,436 - INFO - \u274c 2 kayıt SQL reject tablosuna eklendi: fact_sale
+2025-12-25 15:48:06,436 - INFO - \u274c 2 kayıt SQL reject tablosuna kaydedildi (fact_sale)
+2025-12-25 15:48:06,518 - INFO - \u2705 DQ Issues güncellendi | run_id=48 | dq_issues=2
+2025-12-25 15:48:06,520 - INFO - fact_sale için DQ Issues 2 olarak audit tablosuna işlendi.
+2025-12-25 15:48:06,521 - INFO - \U0001f4cb fact_sale DQ Özeti: 2 negatif değer (quantity)
+2025-12-25 15:48:06,521 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 11:59:29,954 - INFO - ETL süreci başlatıldı.
+2025-12-26 11:59:30,203 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 11:59:30,205 - ERROR - \u274c CSV extract hatası [retail_sales_dataset.csv]: [Errno 2] No such file or directory: 'data/retail_sales_dataset.csv'
+2025-12-26 11:59:30,207 - ERROR - \u274c CSV extract hatası [Retail_Transactions_Dataset.csv]: [Errno 2] No such file or directory: 'data/Retail_Transactions_Dataset.csv'
+2025-12-26 11:59:30,208 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/scanner_data_csv.csv'
+2025-12-26 11:59:30,209 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 11:59:30,264 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 11:59:30,265 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:11:48,063 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:11:48,255 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:11:48,265 - INFO - \u2705 retail_sales_dataset.csv okundu | 1000 satır | Süre: 0.01 sn
+2025-12-26 13:11:51,744 - INFO - \u2705 Retail_Transactions_Dataset.csv okundu | 1000000 satır | Süre: 3.48 sn
+2025-12-26 13:11:51,745 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:11:51,745 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:11:51,783 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:11:51,783 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:14:34,128 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:14:34,308 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:14:34,329 - INFO - \u2705 retail_sales_dataset.csv okundu | 1000 satır | Süre: 0.02 sn
+2025-12-26 13:14:37,954 - INFO - \u2705 Retail_Transactions_Dataset.csv okundu | 1000000 satır | Süre: 3.63 sn
+2025-12-26 13:14:37,954 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:14:37,956 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:14:37,996 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:14:37,996 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:14:38,012 - INFO - \u2705 1000 müşteri kaydı hazırlandı.
+2025-12-26 13:14:38,012 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 13:15:48,736 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:15:48,884 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:15:48,891 - INFO - \u2705 retail_sales_dataset.csv okundu | 1000 satır | Süre: 0.01 sn
+2025-12-26 13:15:52,279 - INFO - \u2705 Retail_Transactions_Dataset.csv okundu | 1000000 satır | Süre: 3.39 sn
+2025-12-26 13:15:52,280 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:15:52,281 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:15:52,319 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:15:52,320 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:15:52,325 - INFO - \u2705 1000 müşteri kaydı hazırlandı.
+2025-12-26 13:15:52,326 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 13:18:47,567 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:18:47,714 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:18:47,720 - INFO - \u2705 retail_sales_dataset.csv okundu | 1000 satır | Süre: 0.01 sn
+2025-12-26 13:18:51,273 - INFO - \u2705 Retail_Transactions_Dataset.csv okundu | 1000000 satır | Süre: 3.55 sn
+2025-12-26 13:18:51,274 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:18:51,275 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:18:51,309 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:18:51,309 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:18:51,316 - INFO - \u2705 1000 müşteri kaydı hazırlandı.
+2025-12-26 13:18:51,316 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 13:30:08,454 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:30:08,620 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:30:08,628 - INFO - \u2705 retail_sales_dataset.csv okundu | 1000 satır | Süre: 0.01 sn
+2025-12-26 13:30:12,167 - INFO - \u2705 Retail_Transactions_Dataset.csv okundu | 1000000 satır | Süre: 3.54 sn
+2025-12-26 13:30:12,168 - ERROR - \u274c CSV extract hatası [scanner_data_csv.csv]: [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:30:12,169 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:30:12,219 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:30:12,219 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:30:12,225 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 13:30:12,226 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 13:42:17,939 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:42:18,102 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:42:18,152 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 13:42:18,173 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 13:42:18,173 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 13:42:21,886 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 13:42:21,887 - INFO - \U0001f4c2 data/raw/scanner_data_csv.csv dosyasından veri okunuyor...
+2025-12-26 13:42:21,887 - ERROR - \u274c CSV extract hatası (data/raw/scanner_data_csv.csv): [Errno 2] No such file or directory: 'data/raw/scanner_data_csv.csv'
+2025-12-26 13:42:21,887 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:42:21,924 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:42:21,924 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:42:21,929 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 13:42:21,929 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 13:43:54,127 - INFO - ETL süreci başlatıldı.
+2025-12-26 13:43:54,404 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 13:43:54,464 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 13:43:54,491 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 13:43:54,491 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 13:43:57,780 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 13:43:57,780 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 13:43:57,915 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 13:43:57,915 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 13:43:57,951 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 13:43:57,951 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 13:43:57,955 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 13:43:57,956 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:02:17,437 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:02:17,603 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:02:17,653 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:02:17,673 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:02:17,673 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:02:21,153 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:02:21,153 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:02:21,300 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:02:21,301 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:02:21,352 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:02:21,352 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:02:21,359 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:02:21,360 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:02:21,429 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:02:21,429 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:02:21,694 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:02:21,695 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:07:24,051 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:07:24,368 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:07:24,428 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:07:24,456 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:07:24,456 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:07:27,735 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:07:27,736 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:07:27,864 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:07:27,864 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:07:27,899 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:07:27,900 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:07:27,905 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:07:27,905 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:07:27,956 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:07:27,956 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:07:28,196 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:07:28,196 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:13:45,248 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:13:45,434 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:13:45,489 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:13:45,514 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:13:45,514 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:13:48,880 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:13:48,881 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:13:49,011 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:13:49,011 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:13:49,046 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:13:49,047 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:13:49,053 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:13:49,054 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:13:49,098 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:13:49,099 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:13:49,339 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:13:49,340 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:17:41,120 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:17:41,395 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:17:41,444 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:17:41,463 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:17:41,464 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:17:45,338 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:17:45,338 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:17:45,483 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:17:45,484 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:17:45,519 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:17:45,520 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:17:45,525 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:17:45,525 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:17:45,577 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:17:45,577 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:17:45,835 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:17:45,836 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:17:45,853 - INFO - \u2705 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 14:17:46,123 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.19 sn)
+2025-12-26 14:17:46,219 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.28 sn | run_id=49
+2025-12-26 14:17:46,220 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 14:17:46,223 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 14:17:46,415 - INFO - \u2705 DQ Issues güncellendi | run_id=49 | dq_issues=0
+2025-12-26 14:17:46,418 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:17:46,939 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.44 sn)
+2025-12-26 14:17:47,023 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.53 sn | run_id=50
+2025-12-26 14:17:47,025 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 14:17:47,030 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 14:17:47,112 - INFO - \u2705 DQ Issues güncellendi | run_id=50 | dq_issues=0
+2025-12-26 14:17:47,115 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:17:47,364 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "store_id" kolonu "dim_store" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_store ADD PRIMARY KEY (store_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_store' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_store ADD PRIMARY KEY (store_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-26 14:17:47,364 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.04 sn)
+2025-12-26 14:17:47,444 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.25 sn | run_id=51
+2025-12-26 14:17:47,447 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 14:17:47,448 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 14:17:47,532 - INFO - \u2705 DQ Issues güncellendi | run_id=51 | dq_issues=0
+2025-12-26 14:17:47,535 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:17:47,938 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.22 sn)
+2025-12-26 14:17:48,027 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.41 sn | run_id=52
+2025-12-26 14:17:48,029 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 14:17:48,034 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 14:17:48,120 - INFO - \u2705 DQ Issues güncellendi | run_id=52 | dq_issues=0
+2025-12-26 14:17:48,124 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:17:48,358 - ERROR - \u274c Incremental Load hatası (fact_sale): (psycopg2.errors.UndefinedColumn) HATA:  "product_name" kolonu "fact_sale" tablosunda mevcut değil
+LINE 1: INSERT INTO fact_sale (sale_id, customer_id, product_name, q...
+                                                     ^
+
+[SQL: INSERT INTO fact_sale (sale_id, customer_id, product_name, quantity, total_amount, date_id) VALUES (%(sale_id__0)s, %(customer_id__0)s, %(product_name__0)s, %(quantity__0)s, %(total_amount__0)s, %(date_id__0)s), (%(sale_id__1)s, %(customer_id__1)s, % ... 122587 characters truncated ... stomer_id__987)s, %(product_name__987)s, %(quantity__987)s, %(total_amount__987)s, %(date_id__987)s)]
+[parameters: {'product_name__0': 'Electronics', 'customer_id__0': 'CUST013', 'total_amount__0': 1500, 'quantity__0': 3, 'date_id__0': 20230805.0, 'sale_id__0': 13, 'product_name__1': 'Clothing', 'customer_id__1': 'CUST014', 'total_amount__1': 120, 'quantity__1': 4, 'date_id__1': 20230117.0, 'sale_id__1': 14, 'product_name__2': 'Electronics', 'customer_id__2': 'CUST015', 'total_amount__2': 2000, 'quantity__2': 4, 'date_id__2': 20230116.0, 'sale_id__2': 15, 'product_name__3': 'Clothing', 'customer_id__3': 'CUST016', 'total_amount__3': 1500, 'quantity__3': 3, 'date_id__3': 20230217.0, 'sale_id__3': 16, 'product_name__4': 'Clothing', 'customer_id__4': 'CUST017', 'total_amount__4': 100, 'quantity__4': 4, 'date_id__4': 20230422.0, 'sale_id__4': 17, 'product_name__5': 'Electronics', 'customer_id__5': 'CUST018', 'total_amount__5': 50, 'quantity__5': 2, 'date_id__5': 20230430.0, 'sale_id__5': 18, 'product_name__6': 'Clothing', 'customer_id__6': 'CUST019', 'total_amount__6': 50, 'quantity__6': 2, 'date_id__6': 20230916.0, 'sale_id__6': 19, 'product_name__7': 'Clothing', 'customer_id__7': 'CUST020', 'total_amount__7': 900, 'quantity__7': 3, 'date_id__7': 20231105.0, 'sale_id__7': 20, 'product_name__8': 'Beauty', 'customer_id__8': 'CUST021' ... 5828 parameters truncated ... 'date_id__979': 20230821.0, 'sale_id__979': 992, 'product_name__980': 'Electronics', 'customer_id__980': 'CUST993', 'total_amount__980': 150, 'quantity__980': 3, 'date_id__980': 20230206.0, 'sale_id__980': 993, 'product_name__981': 'Beauty', 'customer_id__981': 'CUST994', 'total_amount__981': 1000, 'quantity__981': 2, 'date_id__981': 20231218.0, 'sale_id__981': 994, 'product_name__982': 'Clothing', 'customer_id__982': 'CUST995', 'total_amount__982': 30, 'quantity__982': 1, 'date_id__982': 20230430.0, 'sale_id__982': 995, 'product_name__983': 'Clothing', 'customer_id__983': 'CUST996', 'total_amount__983': 50, 'quantity__983': 1, 'date_id__983': 20230516.0, 'sale_id__983': 996, 'product_name__984': 'Beauty', 'customer_id__984': 'CUST997', 'total_amount__984': 90, 'quantity__984': 3, 'date_id__984': 20231117.0, 'sale_id__984': 997, 'product_name__985': 'Beauty', 'customer_id__985': 'CUST998', 'total_amount__985': 100, 'quantity__985': 4, 'date_id__985': 20231029.0, 'sale_id__985': 998, 'product_name__986': 'Electronics', 'customer_id__986': 'CUST999', 'total_amount__986': 150, 'quantity__986': 3, 'date_id__986': 20231205.0, 'sale_id__986': 999, 'product_name__987': 'Electronics', 'customer_id__987': 'CUST1000', 'total_amount__987': 120, 'quantity__987': 4, 'date_id__987': 20230412.0, 'sale_id__987': 1000}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-26 14:17:48,452 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.24 sn | run_id=53
+2025-12-26 14:17:48,455 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 14:17:48,458 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 14:17:48,548 - INFO - \u2705 DQ Issues güncellendi | run_id=53 | dq_issues=0
+2025-12-26 14:17:48,551 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:17:48,552 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 14:22:51,141 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:22:51,304 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:22:51,357 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:22:51,381 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:22:51,381 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:22:54,804 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:22:54,804 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:22:55,086 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:22:55,086 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:22:55,150 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:22:55,151 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:22:55,156 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:22:55,156 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:22:55,220 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:22:55,220 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:22:55,483 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:22:55,483 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:22:55,498 - INFO - \u2705 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 14:22:55,647 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.06 sn)
+2025-12-26 14:22:55,737 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.16 sn | run_id=54
+2025-12-26 14:22:55,740 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 14:22:55,743 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 14:22:55,928 - INFO - \u2705 DQ Issues güncellendi | run_id=54 | dq_issues=0
+2025-12-26 14:22:55,931 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:22:56,493 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.38 sn)
+2025-12-26 14:22:56,584 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.57 sn | run_id=55
+2025-12-26 14:22:56,586 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 14:22:56,590 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 14:22:56,792 - INFO - \u2705 DQ Issues güncellendi | run_id=55 | dq_issues=0
+2025-12-26 14:22:56,795 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:22:56,918 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "store_id" kolonu "dim_store" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_store ADD PRIMARY KEY (store_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_store' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_store ADD PRIMARY KEY (store_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-26 14:22:56,918 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.03 sn)
+2025-12-26 14:22:56,996 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.12 sn | run_id=56
+2025-12-26 14:22:56,999 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 14:22:57,001 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 14:22:57,082 - INFO - \u2705 DQ Issues güncellendi | run_id=56 | dq_issues=0
+2025-12-26 14:22:57,084 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:22:57,513 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.23 sn)
+2025-12-26 14:22:57,607 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.45 sn | run_id=57
+2025-12-26 14:22:57,610 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 14:22:57,612 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 14:22:57,699 - INFO - \u2705 DQ Issues güncellendi | run_id=57 | dq_issues=0
+2025-12-26 14:22:57,703 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:22:57,949 - INFO - fact_sale ilk yükleme yapıldı (1000 satır)
+2025-12-26 14:22:58,031 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.25 sn | run_id=58
+2025-12-26 14:22:58,034 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 14:22:58,037 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 14:22:58,118 - INFO - \u2705 DQ Issues güncellendi | run_id=58 | dq_issues=0
+2025-12-26 14:22:58,121 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:22:58,122 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 14:47:00,780 - INFO - ETL süreci başlatıldı.
+2025-12-26 14:47:01,065 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 14:47:01,103 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:47:01,120 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 14:47:01,120 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 14:47:04,661 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 14:47:04,661 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 14:47:04,804 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 14:47:04,805 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 14:47:04,844 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 14:47:04,844 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 14:47:04,850 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 14:47:04,850 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 14:47:04,903 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 14:47:04,904 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 14:47:05,154 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 14:47:05,154 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 14:47:05,168 - INFO - \u2705 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 14:47:05,435 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.06 sn)
+2025-12-26 14:47:05,630 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.27 sn | run_id=59
+2025-12-26 14:47:05,633 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 14:47:05,636 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 14:47:05,722 - INFO - \u2705 DQ Issues güncellendi | run_id=59 | dq_issues=0
+2025-12-26 14:47:05,724 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:47:06,187 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.38 sn)
+2025-12-26 14:47:06,277 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.47 sn | run_id=60
+2025-12-26 14:47:06,280 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 14:47:06,284 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 14:47:06,367 - INFO - \u2705 DQ Issues güncellendi | run_id=60 | dq_issues=0
+2025-12-26 14:47:06,370 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:47:06,486 - WARNING - \u26a0\ufe0f PK zaten var veya eklenemedi (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "store_id" kolonu "dim_store" tablosunda mevcut değil
+CONTEXT:  SQL deyimi: "ALTER TABLE dim_store ADD PRIMARY KEY (store_id)"
+inline_code_block PL/pgSQL fonksiyonu, 7. satır, SQL ifadesi içinde
+
+[SQL: 
+                        DO $$
+                        BEGIN
+                            IF NOT EXISTS (
+                                SELECT 1 FROM information_schema.table_constraints
+                                WHERE table_name = 'dim_store' AND constraint_type = 'PRIMARY KEY'
+                            ) THEN
+                                ALTER TABLE dim_store ADD PRIMARY KEY (store_id);
+                            END IF;
+                        END $$;
+                    ]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-26 14:47:06,486 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.03 sn)
+2025-12-26 14:47:06,567 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.12 sn | run_id=61
+2025-12-26 14:47:06,568 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 14:47:06,570 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 14:47:06,649 - INFO - \u2705 DQ Issues güncellendi | run_id=61 | dq_issues=0
+2025-12-26 14:47:06,652 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:47:06,969 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.24 sn)
+2025-12-26 14:47:07,058 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.33 sn | run_id=62
+2025-12-26 14:47:07,061 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 14:47:07,062 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 14:47:07,246 - INFO - \u2705 DQ Issues güncellendi | run_id=62 | dq_issues=0
+2025-12-26 14:47:07,249 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:47:07,343 - INFO - Yeni kayıt bulunamadı: fact_sale
+2025-12-26 14:47:07,344 - INFO - \u2705 Incremental load tamamlandı: fact_sale (0.01 sn)
+2025-12-26 14:47:07,422 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=63
+2025-12-26 14:47:07,426 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 14:47:07,428 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 14:47:07,512 - INFO - \u2705 DQ Issues güncellendi | run_id=63 | dq_issues=0
+2025-12-26 14:47:07,515 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 14:47:07,516 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 15:38:34,867 - INFO - ETL süreci başlatıldı.
+2025-12-26 15:38:35,032 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 15:38:35,085 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 15:38:35,115 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 15:38:35,115 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 15:38:38,584 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 15:38:38,585 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 15:38:38,727 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 15:38:38,728 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 15:38:38,773 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 15:38:38,774 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 15:38:38,779 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 15:38:38,780 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 15:38:38,834 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 15:38:38,835 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 15:38:39,093 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 15:38:39,094 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 15:38:39,109 - INFO - \u2705 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 15:38:39,254 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.14 sn)
+2025-12-26 15:38:39,444 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.15 sn | run_id=64
+2025-12-26 15:38:39,447 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 15:38:39,450 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 15:38:39,632 - INFO - \u2705 DQ Issues güncellendi | run_id=64 | dq_issues=0
+2025-12-26 15:38:39,636 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:40,106 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.47 sn)
+2025-12-26 15:38:40,189 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.47 sn | run_id=65
+2025-12-26 15:38:40,191 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 15:38:40,195 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 15:38:40,278 - INFO - \u2705 DQ Issues güncellendi | run_id=65 | dq_issues=0
+2025-12-26 15:38:40,281 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:40,390 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.11 sn)
+2025-12-26 15:38:40,584 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.11 sn | run_id=66
+2025-12-26 15:38:40,586 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 15:38:40,588 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 15:38:40,784 - INFO - \u2705 DQ Issues güncellendi | run_id=66 | dq_issues=0
+2025-12-26 15:38:40,787 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,087 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.30 sn)
+2025-12-26 15:38:41,268 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.30 sn | run_id=67
+2025-12-26 15:38:41,271 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 15:38:41,273 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 15:38:41,356 - INFO - \u2705 DQ Issues güncellendi | run_id=67 | dq_issues=0
+2025-12-26 15:38:41,359 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,534 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.10 sn | run_id=68
+2025-12-26 15:38:41,537 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 15:38:41,540 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 15:38:41,724 - INFO - \u2705 DQ Issues güncellendi | run_id=68 | dq_issues=0
+2025-12-26 15:38:41,728 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,729 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 16:42:46,332 - INFO - ETL süreci başlatıldı.
+2025-12-26 16:42:46,589 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 16:42:46,653 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:42:46,689 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 16:42:46,690 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:42:50,402 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 16:42:50,402 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 16:42:50,560 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 16:42:50,560 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 16:42:50,605 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 16:42:50,606 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 16:42:50,621 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 16:42:50,622 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 16:42:50,674 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 16:42:50,674 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 16:42:50,988 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 16:42:50,988 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 16:44:01,754 - INFO - ETL süreci başlatıldı.
+2025-12-26 16:44:01,954 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 16:44:02,027 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:44:02,058 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 16:44:02,058 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:44:06,482 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 16:44:06,482 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 16:44:06,844 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 16:44:06,845 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 16:44:06,917 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 16:44:06,918 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 16:44:06,927 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 16:44:06,928 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 16:44:06,994 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 16:44:06,994 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 16:44:07,270 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 16:44:07,270 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 16:47:30,879 - INFO - ETL süreci başlatıldı.
+2025-12-26 16:47:31,065 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 16:47:31,118 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:47:31,146 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 16:47:31,147 - INFO - \U0001f4c2 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:47:35,347 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 16:47:35,348 - INFO - \U0001f4c2 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 16:47:35,523 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 16:47:35,523 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 16:47:35,566 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 16:47:35,567 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 16:47:35,572 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 16:47:35,572 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 16:47:35,632 - INFO - \u2705 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 16:47:35,632 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 16:47:35,913 - INFO - \u2705 60 mağaza kaydı oluşturuldu.
+2025-12-26 16:47:35,914 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 16:47:35,943 - INFO - \u2705 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 16:47:36,291 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.35 sn)
+2025-12-26 16:47:36,380 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.35 sn | run_id=69
+2025-12-26 16:47:36,382 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 16:47:36,386 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 16:47:36,481 - INFO - \u2705 DQ Issues güncellendi | run_id=69 | dq_issues=0
+2025-12-26 16:47:36,484 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 16:47:37,081 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.60 sn)
+2025-12-26 16:47:37,165 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.60 sn | run_id=70
+2025-12-26 16:47:37,168 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 16:47:37,172 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 16:47:37,379 - INFO - \u2705 DQ Issues güncellendi | run_id=70 | dq_issues=0
+2025-12-26 16:47:37,382 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 16:47:37,605 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.22 sn)
+2025-12-26 16:47:37,791 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.22 sn | run_id=71
+2025-12-26 16:47:37,794 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 16:47:37,796 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 16:47:37,978 - INFO - \u2705 DQ Issues güncellendi | run_id=71 | dq_issues=0
+2025-12-26 16:47:37,982 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 16:47:38,441 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.46 sn)
+2025-12-26 16:47:38,523 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.46 sn | run_id=72
+2025-12-26 16:47:38,526 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 16:47:38,531 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 16:47:38,616 - INFO - \u2705 DQ Issues güncellendi | run_id=72 | dq_issues=0
+2025-12-26 16:47:38,619 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 16:47:38,802 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.10 sn | run_id=73
+2025-12-26 16:47:38,805 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 16:47:38,808 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 16:47:38,892 - INFO - \u2705 DQ Issues güncellendi | run_id=73 | dq_issues=0
+2025-12-26 16:47:38,895 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 16:47:38,896 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 17:00:09,861 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:00:10,106 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:04:02,241 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:04:02,545 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:04:02,587 - INFO - \U0001f4c2 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:04:02,601 - INFO - \u2705 CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:04:02,602 - ERROR - \u274c CSV extract hatası (data/raw/retail_sales_dataset.csv): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:08:12,330 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:08:12,477 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:08:12,511 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:08:12,527 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:08:12,528 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:08:15,785 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:08:15,785 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:08:15,921 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:08:15,921 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:08:15,953 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:08:47,232 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:08:47,538 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:08:47,588 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:08:47,604 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:08:47,604 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:08:50,887 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:08:50,887 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:08:51,029 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:08:51,029 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:08:51,062 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:08:51,062 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:08:51,066 - INFO - \u2705 1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:09:38,144 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:09:38,300 - INFO - \u2705 Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:09:38,345 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:09:38,364 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:09:38,364 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:09:41,670 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:09:41,671 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:09:41,804 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:09:41,804 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:09:41,835 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:09:41,835 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:09:41,839 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:09:41,839 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 17:09:41,878 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 17:09:41,878 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 17:09:42,106 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 17:09:42,106 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 17:09:42,122 - INFO -  1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 17:09:42,385 - ERROR - \u274c Load hatası (dim_customer): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:09:42,564 - INFO - \U0001f4ca Audit log eklendi: dim_customer | FAILED | 0.26 sn | run_id=74
+2025-12-26 17:09:42,564 - ERROR - \u274c Audit log insert hatası (dim_customer): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:26,916 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:10:27,192 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:10:27,239 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:10:27,254 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:10:27,254 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:10:30,530 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:10:30,531 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:10:30,655 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:10:30,655 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:10:30,686 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:10:30,686 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:10:30,689 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:10:30,689 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 17:10:30,728 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 17:10:30,728 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 17:10:30,949 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 17:10:30,949 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 17:10:30,965 - INFO -  1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 17:10:31,246 - ERROR - \u274c Load hatası (dim_customer): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:10:31,453 - INFO - \U0001f4ca Audit log eklendi: dim_customer | FAILED | 0.28 sn | run_id=75
+2025-12-26 17:10:31,453 - ERROR -  Audit log insert hatası (dim_customer): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:31,453 - ERROR - dim_customer yükleme hatası: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+2025-12-26 17:10:31,890 - ERROR - \u274c Load hatası (dim_product): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:10:31,968 - INFO - \U0001f4ca Audit log eklendi: dim_product | FAILED | 0.44 sn | run_id=76
+2025-12-26 17:10:31,968 - ERROR -  Audit log insert hatası (dim_product): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:31,968 - ERROR - dim_product yükleme hatası: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,078 - ERROR - \u274c Load hatası (dim_store): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,290 - INFO - \U0001f4ca Audit log eklendi: dim_store | FAILED | 0.11 sn | run_id=77
+2025-12-26 17:10:32,290 - ERROR -  Audit log insert hatası (dim_store): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,290 - ERROR - dim_store yükleme hatası: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,576 - ERROR - \u274c Load hatası (dim_date): 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,651 - INFO - \U0001f4ca Audit log eklendi: dim_date | FAILED | 0.29 sn | run_id=78
+2025-12-26 17:10:32,651 - ERROR -  Audit log insert hatası (dim_date): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,652 - ERROR - dim_date yükleme hatası: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,739 - ERROR - \u274c Incremental Load hatası (fact_sale): 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>
+2025-12-26 17:10:32,813 - INFO - \U0001f4ca Audit log eklendi: fact_sale | FAILED | 0.09 sn | run_id=79
+2025-12-26 17:10:32,813 - ERROR -  Audit log insert hatası (fact_sale): 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,813 - ERROR - fact_sale yükleme hatası: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+2025-12-26 17:10:32,813 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 17:20:59,797 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:20:59,950 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:20:59,990 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:21:00,012 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:21:00,012 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:21:03,177 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:21:03,178 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:21:03,321 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:21:03,322 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:21:03,357 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:21:03,358 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:21:03,362 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:21:03,362 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 17:21:03,413 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 17:21:03,413 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 17:21:03,644 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 17:21:03,644 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 17:31:53,500 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:31:53,683 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:31:53,724 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:31:53,740 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:31:53,740 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:31:56,984 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:31:56,984 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:31:57,107 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:31:57,107 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:31:57,144 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:31:57,144 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:31:57,149 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:31:57,149 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 17:31:57,200 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 17:31:57,201 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 17:31:57,431 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 17:31:57,431 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 17:55:38,254 - INFO - ETL süreci başlatıldı.
+2025-12-26 17:55:38,523 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 17:55:38,572 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:55:38,590 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 17:55:38,590 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 17:55:41,804 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 17:55:41,805 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 17:55:41,948 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 17:55:41,948 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 17:55:41,986 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 17:55:41,987 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 17:55:41,992 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 17:55:41,993 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 17:55:42,039 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 17:55:42,040 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 17:55:42,275 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 17:55:42,276 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 17:55:42,464 - INFO - 10000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 17:55:42,726 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.26 sn)
+2025-12-26 17:55:42,912 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.26 sn | run_id=80
+2025-12-26 17:55:42,914 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 17:55:42,917 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 17:55:42,999 - INFO -  DQ Issues güncellendi | run_id=80 | dq_issues=0
+2025-12-26 17:55:43,001 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 17:55:43,460 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.46 sn)
+2025-12-26 17:55:43,553 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.46 sn | run_id=81
+2025-12-26 17:55:43,556 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 17:55:43,560 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 17:55:43,769 - INFO -  DQ Issues güncellendi | run_id=81 | dq_issues=0
+2025-12-26 17:55:43,772 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 17:55:43,991 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.22 sn)
+2025-12-26 17:55:44,069 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.22 sn | run_id=82
+2025-12-26 17:55:44,072 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 17:55:44,074 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 17:55:44,278 - INFO -  DQ Issues güncellendi | run_id=82 | dq_issues=0
+2025-12-26 17:55:44,281 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 17:55:44,590 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.31 sn)
+2025-12-26 17:55:44,783 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.31 sn | run_id=83
+2025-12-26 17:55:44,790 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 17:55:44,793 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 17:55:44,875 - INFO -  DQ Issues güncellendi | run_id=83 | dq_issues=0
+2025-12-26 17:55:44,878 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 17:55:45,073 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=84
+2025-12-26 17:55:45,076 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 17:55:45,082 - WARNING - 10000 boş değerli satır tespit edildi (fact_sale).
+2025-12-26 17:55:45,119 - INFO - \u274c 10000 hatalı kayıt reject klasörüne kaydedildi: data/rejects/rejects_fact_sale_20251226_175545.csv
+2025-12-26 17:55:49,823 - INFO -  10000 kayıt SQL reject tablosuna eklendi: fact_sale
+2025-12-26 17:55:49,824 - INFO - \u274c 10000 kayıt SQL reject tablosuna kaydedildi (fact_sale)
+2025-12-26 17:55:50,020 - INFO -  DQ Issues güncellendi | run_id=84 | dq_issues=10000
+2025-12-26 17:55:50,023 - INFO - fact_sale için DQ Issues 10000 olarak audit tablosuna işlendi.
+2025-12-26 17:55:50,023 - INFO - \U0001f4cb fact_sale DQ Özeti: 10000 boş değerli satır
+2025-12-26 17:55:50,024 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 18:52:23,428 - INFO - ETL süreci başlatıldı.
+2025-12-26 18:52:23,580 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 18:52:23,622 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 18:52:23,640 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 18:52:23,640 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 18:52:26,978 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 18:52:26,978 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 18:52:27,118 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 18:52:27,119 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 18:52:27,151 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 18:52:27,152 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 18:52:27,157 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 18:52:27,158 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 18:52:27,208 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 18:52:27,208 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 18:52:27,460 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 18:52:27,460 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 18:52:35,847 - INFO - \u2705 1000 satış kaydı oluşturuldu (fact_sale).
+2025-12-26 18:52:36,103 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.26 sn)
+2025-12-26 18:52:36,184 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.26 sn | run_id=85
+2025-12-26 18:52:36,187 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 18:52:36,190 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 18:52:36,273 - INFO -  DQ Issues güncellendi | run_id=85 | dq_issues=0
+2025-12-26 18:52:36,276 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 18:52:36,827 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.55 sn)
+2025-12-26 18:52:37,049 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.55 sn | run_id=86
+2025-12-26 18:52:37,052 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 18:52:37,056 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 18:52:37,249 - INFO -  DQ Issues güncellendi | run_id=86 | dq_issues=0
+2025-12-26 18:52:37,253 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 18:52:37,368 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.11 sn)
+2025-12-26 18:52:37,574 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.12 sn | run_id=87
+2025-12-26 18:52:37,577 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 18:52:37,579 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 18:52:37,788 - INFO -  DQ Issues güncellendi | run_id=87 | dq_issues=0
+2025-12-26 18:52:37,791 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 18:52:38,180 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.39 sn)
+2025-12-26 18:52:38,393 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.39 sn | run_id=88
+2025-12-26 18:52:38,397 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 18:52:38,398 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 18:52:38,594 - INFO -  DQ Issues güncellendi | run_id=88 | dq_issues=0
+2025-12-26 18:52:38,598 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 18:52:38,768 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=89
+2025-12-26 18:52:38,771 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 18:52:38,778 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 18:52:38,862 - INFO -  DQ Issues güncellendi | run_id=89 | dq_issues=0
+2025-12-26 18:52:38,866 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 18:52:38,866 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 19:36:49,245 - INFO - ETL süreci başlatıldı.
+2025-12-26 19:36:49,398 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 19:36:49,444 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 19:36:49,459 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 19:36:49,459 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 19:36:52,645 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 19:36:52,645 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 19:36:52,781 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 19:36:52,781 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 19:36:52,819 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 19:36:52,820 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 19:36:52,825 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 19:36:52,825 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 19:36:52,871 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 19:36:52,872 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 19:36:53,105 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 19:36:53,105 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 19:36:53,334 - INFO - \u2705 fact_sale oluşturuldu (1000 kayıt).
+2025-12-26 19:36:53,477 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.14 sn)
+2025-12-26 19:36:53,658 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.14 sn | run_id=90
+2025-12-26 19:36:53,660 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 19:36:53,663 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 19:36:53,744 - INFO -  DQ Issues güncellendi | run_id=90 | dq_issues=0
+2025-12-26 19:36:53,746 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 19:36:54,288 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.54 sn)
+2025-12-26 19:36:54,469 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.54 sn | run_id=91
+2025-12-26 19:36:54,472 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 19:36:54,476 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 19:36:54,557 - INFO -  DQ Issues güncellendi | run_id=91 | dq_issues=0
+2025-12-26 19:36:54,560 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 19:36:54,790 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.23 sn)
+2025-12-26 19:36:54,872 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.23 sn | run_id=92
+2025-12-26 19:36:54,874 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 19:36:54,876 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 19:36:55,066 - INFO -  DQ Issues güncellendi | run_id=92 | dq_issues=0
+2025-12-26 19:36:55,070 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 19:36:55,469 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.40 sn)
+2025-12-26 19:36:55,546 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.40 sn | run_id=93
+2025-12-26 19:36:55,550 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 19:36:55,552 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 19:36:55,730 - INFO -  DQ Issues güncellendi | run_id=93 | dq_issues=0
+2025-12-26 19:36:55,734 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 19:36:56,041 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.09 sn | run_id=94
+2025-12-26 19:36:56,044 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 19:36:56,049 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 19:36:56,131 - INFO -  DQ Issues güncellendi | run_id=94 | dq_issues=0
+2025-12-26 19:36:56,134 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 19:36:56,135 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 20:16:46,641 - INFO - ETL süreci başlatıldı.
+2025-12-26 20:16:46,806 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 20:16:46,851 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 20:16:46,868 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 20:16:46,869 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 20:16:50,662 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 20:16:50,663 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 20:16:50,837 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 20:16:50,837 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 20:16:50,878 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 20:16:50,879 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 20:16:50,883 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-26 20:16:50,884 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 20:16:50,935 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 20:16:50,936 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 20:16:51,199 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-26 20:16:51,200 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 20:16:51,469 - INFO - \u2705 fact_sale oluşturuldu (1000 kayıt).
+2025-12-26 20:16:51,622 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.14 sn)
+2025-12-26 20:16:51,818 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.15 sn | run_id=95
+2025-12-26 20:16:51,821 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 20:16:51,824 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-26 20:16:51,907 - INFO -  DQ Issues güncellendi | run_id=95 | dq_issues=0
+2025-12-26 20:16:51,911 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 20:16:52,487 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.56 sn)
+2025-12-26 20:16:52,665 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.58 sn | run_id=96
+2025-12-26 20:16:52,668 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 20:16:52,672 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-26 20:16:52,756 - INFO -  DQ Issues güncellendi | run_id=96 | dq_issues=0
+2025-12-26 20:16:52,759 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 20:16:52,971 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.21 sn)
+2025-12-26 20:16:53,157 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.21 sn | run_id=97
+2025-12-26 20:16:53,160 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 20:16:53,162 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-26 20:16:53,359 - INFO -  DQ Issues güncellendi | run_id=97 | dq_issues=0
+2025-12-26 20:16:53,362 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 20:16:53,690 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.33 sn)
+2025-12-26 20:16:53,771 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.33 sn | run_id=98
+2025-12-26 20:16:53,774 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 20:16:53,777 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-26 20:16:53,860 - INFO -  DQ Issues güncellendi | run_id=98 | dq_issues=0
+2025-12-26 20:16:53,863 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 20:16:54,080 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.14 sn | run_id=99
+2025-12-26 20:16:54,083 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 20:16:54,091 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-26 20:16:54,176 - INFO -  DQ Issues güncellendi | run_id=99 | dq_issues=0
+2025-12-26 20:16:54,179 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 20:16:54,180 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 20:16:54,180 - INFO - ETL pipeline tamamlandı (7.54 sn).
+2025-12-27 14:33:21,967 - INFO - ETL süreci başlatıldı.
+2025-12-27 14:33:22,397 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-27 14:33:22,463 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:33:22,522 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-27 14:33:22,522 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:33:26,982 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-27 14:33:26,982 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-27 14:33:27,147 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-27 14:33:27,147 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-27 14:33:27,201 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-27 14:33:27,201 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-27 14:33:27,218 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-27 14:33:27,219 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-27 14:33:27,272 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-27 14:33:27,272 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-27 14:33:27,532 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-27 14:33:27,533 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-27 14:33:27,709 - INFO - \u2705 fact_sale oluşturuldu (10000 kayıt).
+2025-12-27 14:33:27,988 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.23 sn)
+2025-12-27 14:33:28,080 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.23 sn | run_id=100
+2025-12-27 14:33:28,082 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-27 14:33:28,086 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-27 14:33:28,182 - INFO -  DQ Issues güncellendi | run_id=100 | dq_issues=0
+2025-12-27 14:33:28,183 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:33:28,755 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.57 sn)
+2025-12-27 14:33:28,838 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.57 sn | run_id=101
+2025-12-27 14:33:28,842 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-27 14:33:28,846 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-27 14:33:28,930 - INFO -  DQ Issues güncellendi | run_id=101 | dq_issues=0
+2025-12-27 14:33:28,933 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:33:29,046 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.11 sn)
+2025-12-27 14:33:29,127 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.11 sn | run_id=102
+2025-12-27 14:33:29,129 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-27 14:33:29,131 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-27 14:33:29,314 - INFO -  DQ Issues güncellendi | run_id=102 | dq_issues=0
+2025-12-27 14:33:29,317 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:33:29,742 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.42 sn)
+2025-12-27 14:33:29,824 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.42 sn | run_id=103
+2025-12-27 14:33:29,825 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-27 14:33:29,829 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-27 14:33:30,018 - INFO -  DQ Issues güncellendi | run_id=103 | dq_issues=0
+2025-12-27 14:33:30,020 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:33:30,224 - ERROR - \u274c Incremental Load hatası (fact_sale): (psycopg2.errors.InvalidTextRepresentation) HATA:  bigint tipi için geçersiz giriş sözdizimi: "CUST101"
+LINE 1: ...d, quantity, total_amount, date_id) VALUES (1001, 'CUST101',...
+                                                             ^
+
+[SQL: INSERT INTO public.fact_sale (sale_id, customer_id, product_id, store_id, quantity, total_amount, date_id) VALUES (%(sale_id__0)s, %(customer_id__0)s, %(product_id__0)s, %(store_id__0)s, %(quantity__0)s, %(total_amount__0)s, %(date_id__0)s), (%(sale_ ... 140992 characters truncated ...  %(product_id__999)s, %(store_id__999)s, %(quantity__999)s, %(total_amount__999)s, %(date_id__999)s)]
+[parameters: {'customer_id__0': 'CUST101', 'store_id__0': 1, 'sale_id__0': 1001, 'date_id__0': 20230129.0, 'total_amount__0': 600, 'product_id__0': 0, 'quantity__0': 2, 'customer_id__1': 'CUST101', 'store_id__1': 1, 'sale_id__1': 1002, 'date_id__1': 20230129.0, 'total_amount__1': 600, 'product_id__1': 0, 'quantity__1': 2, 'customer_id__2': 'CUST101', 'store_id__2': 1, 'sale_id__2': 1003, 'date_id__2': 20230129.0, 'total_amount__2': 600, 'product_id__2': 0, 'quantity__2': 2, 'customer_id__3': 'CUST101', 'store_id__3': 1, 'sale_id__3': 1004, 'date_id__3': 20230129.0, 'total_amount__3': 600, 'product_id__3': 0, 'quantity__3': 2, 'customer_id__4': 'CUST101', 'store_id__4': 1, 'sale_id__4': 1005, 'date_id__4': 20230129.0, 'total_amount__4': 600, 'product_id__4': 0, 'quantity__4': 2, 'customer_id__5': 'CUST101', 'store_id__5': 1, 'sale_id__5': 1006, 'date_id__5': 20230129.0, 'total_amount__5': 600, 'product_id__5': 0, 'quantity__5': 2, 'customer_id__6': 'CUST101', 'store_id__6': 1, 'sale_id__6': 1007, 'date_id__6': 20230129.0, 'total_amount__6': 600, 'product_id__6': 0, 'quantity__6': 2, 'customer_id__7': 'CUST101' ... 6900 parameters truncated ... 'quantity__992': 3, 'customer_id__993': 'CUST200', 'store_id__993': 1, 'sale_id__993': 1994, 'date_id__993': 20230901.0, 'total_amount__993': 150, 'product_id__993': 0, 'quantity__993': 3, 'customer_id__994': 'CUST200', 'store_id__994': 1, 'sale_id__994': 1995, 'date_id__994': 20230901.0, 'total_amount__994': 150, 'product_id__994': 0, 'quantity__994': 3, 'customer_id__995': 'CUST200', 'store_id__995': 1, 'sale_id__995': 1996, 'date_id__995': 20230901.0, 'total_amount__995': 150, 'product_id__995': 0, 'quantity__995': 3, 'customer_id__996': 'CUST200', 'store_id__996': 1, 'sale_id__996': 1997, 'date_id__996': 20230901.0, 'total_amount__996': 150, 'product_id__996': 0, 'quantity__996': 3, 'customer_id__997': 'CUST200', 'store_id__997': 1, 'sale_id__997': 1998, 'date_id__997': 20230901.0, 'total_amount__997': 150, 'product_id__997': 0, 'quantity__997': 3, 'customer_id__998': 'CUST200', 'store_id__998': 1, 'sale_id__998': 1999, 'date_id__998': 20230901.0, 'total_amount__998': 150, 'product_id__998': 0, 'quantity__998': 3, 'customer_id__999': 'CUST200', 'store_id__999': 1, 'sale_id__999': 2000, 'date_id__999': 20230901.0, 'total_amount__999': 150, 'product_id__999': 0, 'quantity__999': 3}]
+(Background on this error at: https://sqlalche.me/e/20/9h9h)
+2025-12-27 14:33:30,457 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.21 sn | run_id=104
+2025-12-27 14:33:30,464 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-27 14:33:30,472 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-27 14:33:30,602 - INFO -  DQ Issues güncellendi | run_id=104 | dq_issues=0
+2025-12-27 14:33:30,603 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:33:30,604 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-27 14:33:30,604 - INFO - ETL pipeline tamamlandı (8.64 sn).
+2025-12-27 14:37:39,932 - INFO - ETL süreci başlatıldı.
+2025-12-27 14:37:40,087 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-27 14:37:40,129 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:37:40,143 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-27 14:37:40,143 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:37:43,568 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-27 14:37:43,569 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-27 14:37:43,707 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-27 14:37:43,707 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-27 14:37:43,747 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-27 14:37:43,748 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-27 14:37:43,752 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-27 14:37:43,753 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-27 14:37:43,801 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-27 14:37:43,802 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-27 14:37:44,039 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-27 14:37:44,040 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-27 14:37:44,192 - INFO - \u2705 fact_sale oluşturuldu (1000 kayıt).
+2025-12-27 14:37:44,478 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.24 sn)
+2025-12-27 14:37:44,557 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.24 sn | run_id=105
+2025-12-27 14:37:44,560 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-27 14:37:44,563 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-27 14:37:44,647 - INFO -  DQ Issues güncellendi | run_id=105 | dq_issues=0
+2025-12-27 14:37:44,650 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:37:45,129 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.48 sn)
+2025-12-27 14:37:45,206 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.48 sn | run_id=106
+2025-12-27 14:37:45,208 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-27 14:37:45,213 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-27 14:37:45,421 - INFO -  DQ Issues güncellendi | run_id=106 | dq_issues=0
+2025-12-27 14:37:45,424 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:37:45,670 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.25 sn)
+2025-12-27 14:37:45,751 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.25 sn | run_id=107
+2025-12-27 14:37:45,754 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-27 14:37:45,756 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-27 14:37:45,840 - INFO -  DQ Issues güncellendi | run_id=107 | dq_issues=0
+2025-12-27 14:37:45,843 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:37:46,142 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.30 sn)
+2025-12-27 14:37:46,417 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.30 sn | run_id=108
+2025-12-27 14:37:46,452 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-27 14:37:46,459 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-27 14:37:46,660 - INFO -  DQ Issues güncellendi | run_id=108 | dq_issues=0
+2025-12-27 14:37:46,663 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:37:46,883 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.14 sn | run_id=109
+2025-12-27 14:37:46,886 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-27 14:37:46,889 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-27 14:37:46,970 - INFO -  DQ Issues güncellendi | run_id=109 | dq_issues=0
+2025-12-27 14:37:46,973 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:37:46,973 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-27 14:37:46,974 - INFO - ETL pipeline tamamlandı (7.04 sn).
+2025-12-27 14:42:13,844 - INFO - ETL süreci başlatıldı.
+2025-12-27 14:42:14,138 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-27 14:42:14,182 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:42:14,200 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-27 14:42:14,201 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:42:17,543 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-27 14:42:17,544 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-27 14:42:17,685 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-27 14:42:17,685 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-27 14:42:17,720 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-27 14:42:17,721 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-27 14:42:17,725 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-27 14:42:17,725 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-27 14:42:17,775 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-27 14:42:17,776 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-27 14:42:18,035 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-27 14:42:18,036 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-27 14:42:18,139 - ERROR - ETL genel hata: Length of values (189) does not match length of index (187)
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 58, in run_etl
+    fact_sale = transform_fact_sales(retail_sales_df, transactions_df, scanner_df)
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\transformers\sales_transformer.py", line 173, in transform_fact_sales
+    product_map["category"] = ["Beauty", "Clothing", "Electronics"] * (len(product_map) // 3 + 1)
+  File "C:\Anaconda3\lib\site-packages\pandas\core\frame.py", line 4322, in __setitem__
+    self._set_item(key, value)
+  File "C:\Anaconda3\lib\site-packages\pandas\core\frame.py", line 4535, in _set_item
+    value, refs = self._sanitize_column(value)
+  File "C:\Anaconda3\lib\site-packages\pandas\core\frame.py", line 5288, in _sanitize_column
+    com.require_length_match(value, self.index)
+  File "C:\Anaconda3\lib\site-packages\pandas\core\common.py", line 573, in require_length_match
+    raise ValueError(
+ValueError: Length of values (189) does not match length of index (187)
+2025-12-27 14:42:18,252 - INFO - ETL pipeline tamamlandı (4.41 sn).
+2025-12-27 14:49:47,200 - INFO - ETL süreci başlatıldı.
+2025-12-27 14:49:47,369 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-27 14:49:47,409 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:49:47,426 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-27 14:49:47,426 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-27 14:49:51,371 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-27 14:49:51,371 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-27 14:49:51,509 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-27 14:49:51,510 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-27 14:49:51,546 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-27 14:49:51,547 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-27 14:49:51,552 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-27 14:49:51,552 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-27 14:49:51,605 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-27 14:49:51,605 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-27 14:49:51,854 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-27 14:49:51,854 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-27 14:49:52,118 - INFO - \u2705 fact_sale oluşturuldu (58102 kayıt).
+2025-12-27 14:49:52,406 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.24 sn)
+2025-12-27 14:49:52,487 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.24 sn | run_id=110
+2025-12-27 14:49:52,490 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-27 14:49:52,492 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-27 14:49:52,572 - INFO -  DQ Issues güncellendi | run_id=110 | dq_issues=0
+2025-12-27 14:49:52,575 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:49:53,174 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.60 sn)
+2025-12-27 14:49:53,364 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.60 sn | run_id=111
+2025-12-27 14:49:53,367 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-27 14:49:53,370 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-27 14:49:53,564 - INFO -  DQ Issues güncellendi | run_id=111 | dq_issues=0
+2025-12-27 14:49:53,567 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:49:53,781 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.21 sn)
+2025-12-27 14:49:53,993 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.21 sn | run_id=112
+2025-12-27 14:49:53,996 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-27 14:49:53,998 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-27 14:49:54,081 - INFO -  DQ Issues güncellendi | run_id=112 | dq_issues=0
+2025-12-27 14:49:54,085 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:49:54,506 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.42 sn)
+2025-12-27 14:49:54,589 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.42 sn | run_id=113
+2025-12-27 14:49:54,591 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-27 14:49:54,593 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-27 14:49:54,678 - INFO -  DQ Issues güncellendi | run_id=113 | dq_issues=0
+2025-12-27 14:49:54,682 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:49:56,720 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 1.95 sn | run_id=114
+2025-12-27 14:49:56,722 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-27 14:49:56,728 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-27 14:49:56,944 - INFO -  DQ Issues güncellendi | run_id=114 | dq_issues=0
+2025-12-27 14:49:56,947 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 14:49:56,947 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-27 14:49:56,948 - INFO - ETL pipeline tamamlandı (9.75 sn).
+2025-12-27 15:14:13,973 - INFO - ETL süreci başlatıldı.
+2025-12-27 15:14:14,239 - INFO -  Audit tablosu kontrol edildi / güncellendi.
+2025-12-27 15:14:14,287 - INFO -  data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-27 15:14:14,301 - INFO -  CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-27 15:14:14,302 - INFO -  data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-27 15:14:18,207 - INFO -  CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-27 15:14:18,208 - INFO -  data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-27 15:14:18,355 - INFO -  CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-27 15:14:18,355 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-27 15:14:18,390 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-27 15:14:18,391 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-27 15:14:18,396 - INFO -  1000 müşteri kaydı oluşturuldu.
+2025-12-27 15:14:18,397 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-27 15:14:18,450 - INFO -  15300 ürün kaydı hazırlandı (dim_product).
+2025-12-27 15:14:18,450 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-27 15:14:18,703 - INFO -  60 mağaza kaydı oluşturuldu.
+2025-12-27 15:14:18,703 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-27 15:14:19,099 - INFO - \u2705 fact_sale oluşturuldu (58102 kayıt).
+2025-12-27 15:14:19,285 - INFO - \u2705 Full load tamamlandı: dim_customer (1000 satır, 0.14 sn)
+2025-12-27 15:14:19,365 - INFO - \U0001f4ca Audit log eklendi: dim_customer | SUCCESS | 0.14 sn | run_id=115
+2025-12-27 15:14:19,368 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-27 15:14:19,371 - INFO - \u2705 dim_customer verisi Data Quality testinden geçti.
+2025-12-27 15:14:19,571 - INFO -  DQ Issues güncellendi | run_id=115 | dq_issues=0
+2025-12-27 15:14:19,584 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 15:14:20,088 - INFO - \u2705 Full load tamamlandı: dim_product (15300 satır, 0.50 sn)
+2025-12-27 15:14:20,176 - INFO - \U0001f4ca Audit log eklendi: dim_product | SUCCESS | 0.50 sn | run_id=116
+2025-12-27 15:14:20,179 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-27 15:14:20,183 - INFO - \u2705 dim_product verisi Data Quality testinden geçti.
+2025-12-27 15:14:20,359 - INFO -  DQ Issues güncellendi | run_id=116 | dq_issues=0
+2025-12-27 15:14:20,362 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 15:14:20,479 - INFO - \u2705 Full load tamamlandı: dim_store (60 satır, 0.12 sn)
+2025-12-27 15:14:20,563 - INFO - \U0001f4ca Audit log eklendi: dim_store | SUCCESS | 0.12 sn | run_id=117
+2025-12-27 15:14:20,565 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-27 15:14:20,567 - INFO - \u2705 dim_store verisi Data Quality testinden geçti.
+2025-12-27 15:14:20,751 - INFO -  DQ Issues güncellendi | run_id=117 | dq_issues=0
+2025-12-27 15:14:20,754 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 15:14:21,082 - INFO - \u2705 Full load tamamlandı: dim_date (4018 satır, 0.33 sn)
+2025-12-27 15:14:21,164 - INFO - \U0001f4ca Audit log eklendi: dim_date | SUCCESS | 0.33 sn | run_id=118
+2025-12-27 15:14:21,167 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-27 15:14:21,170 - INFO - \u2705 dim_date verisi Data Quality testinden geçti.
+2025-12-27 15:14:21,258 - INFO -  DQ Issues güncellendi | run_id=118 | dq_issues=0
+2025-12-27 15:14:21,261 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 15:14:21,473 - INFO - \u2705 Incremental yükleme tamamlandı: fact_sale [0.21 sn]
+2025-12-27 15:14:21,662 - INFO - \U0001f4ca Audit log eklendi: fact_sale | SUCCESS | 0.21 sn | run_id=119
+2025-12-27 15:14:21,664 - INFO - \U0001f50d Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-27 15:14:21,670 - INFO - \u2705 fact_sale verisi Data Quality testinden geçti.
+2025-12-27 15:14:21,759 - INFO -  DQ Issues güncellendi | run_id=119 | dq_issues=0
+2025-12-27 15:14:21,761 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-27 15:14:21,762 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-27 15:14:21,762 - INFO - ETL pipeline tamamlandı (7.79 sn).
+2025-12-29 11:40:50,500 - INFO - ETL sÃ¼reci baÅŸlatÄ±ldÄ±.
+2025-12-29 11:40:50,775 - INFO - âœ… Audit tablosu baÅŸarÄ±yla oluÅŸturuldu veya mevcut.
+2025-12-29 11:40:50,960 - INFO - âœ… Reject tablosu oluÅŸturuldu / kontrol edildi.
+2025-12-29 11:40:51,012 - INFO - âœ… retail_sales_dataset.csv baÅŸarÄ±yla okundu (1000 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:40:55,680 - INFO - âœ… Retail_Transactions_Dataset.csv baÅŸarÄ±yla okundu (1000000 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:40:55,875 - INFO - âœ… scanner_data.csv baÅŸarÄ±yla okundu (131706 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:40:55,875 - INFO - Transform: Dim_Date tablosu oluÅŸturuluyor...
+2025-12-29 11:40:55,915 - INFO - âœ… Dim_Date tablosu oluÅŸturuldu (366 satÄ±r, 2023-01-01 â†’ 2024-01-01)
+2025-12-29 11:40:55,933 - INFO - 1000 mÃ¼ÅŸteri kaydÄ± oluÅŸturuldu.
+2025-12-29 11:40:55,995 - INFO - 15300 Ã¼rÃ¼n kaydÄ± hazÄ±rlandÄ±.
+2025-12-29 11:40:56,264 - INFO - 60 maÄŸaza kaydÄ± oluÅŸturuldu.
+2025-12-29 11:40:56,429 - INFO - 1000 satÄ±ÅŸ kaydÄ± dÃ¶nÃ¼ÅŸtÃ¼rÃ¼ldÃ¼ (fact_sale).
+2025-12-29 11:40:56,759 - INFO - âœ… Full load tamamlandÄ±: dim_customer (1000 satÄ±r, 0.33 sn)
+2025-12-29 11:40:56,848 - ERROR - âŒ Audit log insert hatasÄ± (dim_customer): (psycopg2.errors.UndefinedColumn) HATA:  "etl_version" kolonu "etl_audit_log" tablosunda mevcut deÄŸil
+LINE 4: ...ror_message, run_by, duration_seconds, dq_issues, etl_versio...
+                                                             ^
+
+[SQL: 
+                INSERT INTO etl_audit_log 
+                    (table_name, rows_loaded, start_time, end_time, status, 
+                     error_message, run_by, duration_seconds, dq_issues, etl_version)
+                VALUES 
+                    (%(table_name)s, %(rows_loaded)s, %(start_time)s, %(end_time)s, %(status)s, 
+                     %(error_message)s, %(run_by)s, %(duration_seconds)s, %(dq_issues)s, %(etl_version)s)
+                RETURNING run_id;
+            ]
+[parameters: {'table_name': 'dim_customer', 'rows_loaded': 1000, 'start_time': datetime.datetime(2025, 12, 29, 11, 40, 56, 429111), 'end_time': datetime.datetime(2025, 12, 29, 11, 40, 56, 759288), 'status': 'SUCCESS', 'error_message': None, 'run_by': 'Meric', 'duration_seconds': 0.33, 'dq_issues': 0, 'etl_version': 'v3.0'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-29 11:40:56,850 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_customer
+2025-12-29 11:40:56,856 - INFO - âœ… dim_customer tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:40:56,856 - WARNING - âš ï¸ dim_customer iÃ§in run_id bulunamadÄ± â€” Audit'e iÅŸlenemedi.
+2025-12-29 11:40:56,856 - INFO - ğŸ“‹ dim_customer DQ Ã–zeti: Temiz veri
+2025-12-29 11:40:57,421 - INFO - âœ… Full load tamamlandÄ±: dim_product (15300 satÄ±r, 0.56 sn)
+2025-12-29 11:40:57,635 - ERROR - âŒ Audit log insert hatasÄ± (dim_product): (psycopg2.errors.UndefinedColumn) HATA:  "etl_version" kolonu "etl_audit_log" tablosunda mevcut deÄŸil
+LINE 4: ...ror_message, run_by, duration_seconds, dq_issues, etl_versio...
+                                                             ^
+
+[SQL: 
+                INSERT INTO etl_audit_log 
+                    (table_name, rows_loaded, start_time, end_time, status, 
+                     error_message, run_by, duration_seconds, dq_issues, etl_version)
+                VALUES 
+                    (%(table_name)s, %(rows_loaded)s, %(start_time)s, %(end_time)s, %(status)s, 
+                     %(error_message)s, %(run_by)s, %(duration_seconds)s, %(dq_issues)s, %(etl_version)s)
+                RETURNING run_id;
+            ]
+[parameters: {'table_name': 'dim_product', 'rows_loaded': 15300, 'start_time': datetime.datetime(2025, 12, 29, 11, 40, 56, 856775), 'end_time': datetime.datetime(2025, 12, 29, 11, 40, 57, 421039), 'status': 'SUCCESS', 'error_message': None, 'run_by': 'Meric', 'duration_seconds': 0.56, 'dq_issues': 0, 'etl_version': 'v3.0'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-29 11:40:57,637 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_product
+2025-12-29 11:40:57,642 - INFO - âœ… dim_product tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:40:57,642 - WARNING - âš ï¸ dim_product iÃ§in run_id bulunamadÄ± â€” Audit'e iÅŸlenemedi.
+2025-12-29 11:40:57,643 - INFO - ğŸ“‹ dim_product DQ Ã–zeti: Temiz veri
+2025-12-29 11:40:57,860 - INFO - âœ… Full load tamamlandÄ±: dim_store (60 satÄ±r, 0.22 sn)
+2025-12-29 11:40:58,048 - ERROR - âŒ Audit log insert hatasÄ± (dim_store): (psycopg2.errors.UndefinedColumn) HATA:  "etl_version" kolonu "etl_audit_log" tablosunda mevcut deÄŸil
+LINE 4: ...ror_message, run_by, duration_seconds, dq_issues, etl_versio...
+                                                             ^
+
+[SQL: 
+                INSERT INTO etl_audit_log 
+                    (table_name, rows_loaded, start_time, end_time, status, 
+                     error_message, run_by, duration_seconds, dq_issues, etl_version)
+                VALUES 
+                    (%(table_name)s, %(rows_loaded)s, %(start_time)s, %(end_time)s, %(status)s, 
+                     %(error_message)s, %(run_by)s, %(duration_seconds)s, %(dq_issues)s, %(etl_version)s)
+                RETURNING run_id;
+            ]
+[parameters: {'table_name': 'dim_store', 'rows_loaded': 60, 'start_time': datetime.datetime(2025, 12, 29, 11, 40, 57, 643342), 'end_time': datetime.datetime(2025, 12, 29, 11, 40, 57, 860950), 'status': 'SUCCESS', 'error_message': None, 'run_by': 'Meric', 'duration_seconds': 0.22, 'dq_issues': 0, 'etl_version': 'v3.0'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-29 11:40:58,050 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_store
+2025-12-29 11:40:58,053 - INFO - âœ… dim_store tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:40:58,053 - WARNING - âš ï¸ dim_store iÃ§in run_id bulunamadÄ± â€” Audit'e iÅŸlenemedi.
+2025-12-29 11:40:58,054 - INFO - ğŸ“‹ dim_store DQ Ã–zeti: Temiz veri
+2025-12-29 11:40:58,191 - INFO - âœ… Full load tamamlandÄ±: dim_date (366 satÄ±r, 0.14 sn)
+2025-12-29 11:40:58,272 - ERROR - âŒ Audit log insert hatasÄ± (dim_date): (psycopg2.errors.UndefinedColumn) HATA:  "etl_version" kolonu "etl_audit_log" tablosunda mevcut deÄŸil
+LINE 4: ...ror_message, run_by, duration_seconds, dq_issues, etl_versio...
+                                                             ^
+
+[SQL: 
+                INSERT INTO etl_audit_log 
+                    (table_name, rows_loaded, start_time, end_time, status, 
+                     error_message, run_by, duration_seconds, dq_issues, etl_version)
+                VALUES 
+                    (%(table_name)s, %(rows_loaded)s, %(start_time)s, %(end_time)s, %(status)s, 
+                     %(error_message)s, %(run_by)s, %(duration_seconds)s, %(dq_issues)s, %(etl_version)s)
+                RETURNING run_id;
+            ]
+[parameters: {'table_name': 'dim_date', 'rows_loaded': 366, 'start_time': datetime.datetime(2025, 12, 29, 11, 40, 58, 54616), 'end_time': datetime.datetime(2025, 12, 29, 11, 40, 58, 192455), 'status': 'SUCCESS', 'error_message': None, 'run_by': 'Meric', 'duration_seconds': 0.14, 'dq_issues': 0, 'etl_version': 'v3.0'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-29 11:40:58,274 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_date
+2025-12-29 11:40:58,283 - INFO - âœ… dim_date tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:40:58,283 - WARNING - âš ï¸ dim_date iÃ§in run_id bulunamadÄ± â€” Audit'e iÅŸlenemedi.
+2025-12-29 11:40:58,284 - INFO - ğŸ“‹ dim_date DQ Ã–zeti: Temiz veri
+2025-12-29 11:40:58,640 - INFO - Yeni kayÄ±t bulunamadÄ±: fact_sale
+2025-12-29 11:40:58,641 - INFO - âœ… Incremental yÃ¼kleme tamamlandÄ± â†’ fact_sale (0.36 sn)
+2025-12-29 11:40:58,853 - ERROR - âŒ Audit log insert hatasÄ± (fact_sale): (psycopg2.errors.UndefinedColumn) HATA:  "etl_version" kolonu "etl_audit_log" tablosunda mevcut deÄŸil
+LINE 4: ...ror_message, run_by, duration_seconds, dq_issues, etl_versio...
+                                                             ^
+
+[SQL: 
+                INSERT INTO etl_audit_log 
+                    (table_name, rows_loaded, start_time, end_time, status, 
+                     error_message, run_by, duration_seconds, dq_issues, etl_version)
+                VALUES 
+                    (%(table_name)s, %(rows_loaded)s, %(start_time)s, %(end_time)s, %(status)s, 
+                     %(error_message)s, %(run_by)s, %(duration_seconds)s, %(dq_issues)s, %(etl_version)s)
+                RETURNING run_id;
+            ]
+[parameters: {'table_name': 'fact_sale', 'rows_loaded': 1000, 'start_time': datetime.datetime(2025, 12, 29, 11, 40, 58, 284864), 'end_time': datetime.datetime(2025, 12, 29, 11, 40, 58, 643018), 'status': 'SUCCESS', 'error_message': None, 'run_by': 'Meric', 'duration_seconds': 0.36, 'dq_issues': 0, 'etl_version': 'v3.0'}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2025-12-29 11:40:58,854 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: fact_sale
+2025-12-29 11:40:58,859 - WARNING - 1000 boÅŸ deÄŸer bulundu (fact_sale)
+2025-12-29 11:40:58,878 - INFO - âŒ 1000 kayÄ±t reject dosyasÄ±na kaydedildi: data/rejects/rejects_fact_sale_20251229_114058.csv
+2025-12-29 11:40:58,878 - WARNING - âš ï¸ fact_sale iÃ§in run_id bulunamadÄ± â€” Audit'e iÅŸlenemedi.
+2025-12-29 11:40:58,878 - INFO - ğŸ“‹ fact_sale DQ Ã–zeti: 1000 null deÄŸer
+2025-12-29 11:40:58,879 - INFO - ETL sÃ¼reci baÅŸarÄ±yla tamamlandÄ±.
+2025-12-29 11:40:58,879 - INFO - ETL pipeline tamamlandÄ± (8.38 sn).
+2025-12-29 11:57:12,339 - INFO - ETL sÃ¼reci baÅŸlatÄ±ldÄ±.
+2025-12-29 11:57:12,493 - INFO - âœ… Audit tablosu baÅŸarÄ±yla oluÅŸturuldu veya mevcut.
+2025-12-29 11:57:12,581 - INFO - âœ… Reject tablosu oluÅŸturuldu / kontrol edildi.
+2025-12-29 11:57:12,615 - INFO - âœ… retail_sales_dataset.csv baÅŸarÄ±yla okundu (1000 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:57:16,624 - INFO - âœ… Retail_Transactions_Dataset.csv baÅŸarÄ±yla okundu (1000000 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:57:16,760 - INFO - âœ… scanner_data.csv baÅŸarÄ±yla okundu (131706 satÄ±r, ayraÃ§=',', enc='ascii')
+2025-12-29 11:57:16,761 - INFO - Transform: Dim_Date tablosu oluÅŸturuluyor...
+2025-12-29 11:57:16,769 - INFO - âœ… Dim_Date tablosu oluÅŸturuldu (366 satÄ±r, 2023-01-01 â†’ 2024-01-01)
+2025-12-29 11:57:16,775 - INFO - 1000 mÃ¼ÅŸteri kaydÄ± oluÅŸturuldu.
+2025-12-29 11:57:16,826 - INFO - 15300 Ã¼rÃ¼n kaydÄ± hazÄ±rlandÄ±.
+2025-12-29 11:57:17,065 - INFO - 60 maÄŸaza kaydÄ± oluÅŸturuldu.
+2025-12-29 11:57:17,213 - INFO - 1000 satÄ±ÅŸ kaydÄ± dÃ¶nÃ¼ÅŸtÃ¼rÃ¼ldÃ¼ (fact_sale).
+2025-12-29 11:57:17,377 - INFO - âœ… Full load tamamlandÄ±: dim_customer (1000 satÄ±r, 0.16 sn)
+2025-12-29 11:57:17,462 - INFO - ğŸ“Š Audit log eklendi â†’ dim_customer | SUCCESS | run_id=120 | 0.16 sn
+2025-12-29 11:57:17,464 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_customer
+2025-12-29 11:57:17,467 - INFO - âœ… dim_customer tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:57:17,586 - INFO - âœ… DQ Issues gÃ¼ncellendi | run_id=120 | 0 issue
+2025-12-29 11:57:17,587 - INFO - ğŸ“Š Audit tablosu gÃ¼ncellendi (dim_customer): 0 issue
+2025-12-29 11:57:17,587 - INFO - ğŸ“‹ dim_customer DQ Ã–zeti: Temiz veri
+2025-12-29 11:57:18,052 - INFO - âœ… Full load tamamlandÄ±: dim_product (15300 satÄ±r, 0.46 sn)
+2025-12-29 11:57:18,259 - INFO - ğŸ“Š Audit log eklendi â†’ dim_product | SUCCESS | run_id=121 | 0.46 sn
+2025-12-29 11:57:18,262 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_product
+2025-12-29 11:57:18,266 - INFO - âœ… dim_product tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:57:18,350 - INFO - âœ… DQ Issues gÃ¼ncellendi | run_id=121 | 0 issue
+2025-12-29 11:57:18,353 - INFO - ğŸ“Š Audit tablosu gÃ¼ncellendi (dim_product): 0 issue
+2025-12-29 11:57:18,353 - INFO - ğŸ“‹ dim_product DQ Ã–zeti: Temiz veri
+2025-12-29 11:57:18,470 - INFO - âœ… Full load tamamlandÄ±: dim_store (60 satÄ±r, 0.12 sn)
+2025-12-29 11:57:18,561 - INFO - ğŸ“Š Audit log eklendi â†’ dim_store | SUCCESS | run_id=122 | 0.12 sn
+2025-12-29 11:57:18,563 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_store
+2025-12-29 11:57:18,565 - INFO - âœ… dim_store tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:57:18,645 - INFO - âœ… DQ Issues gÃ¼ncellendi | run_id=122 | 0 issue
+2025-12-29 11:57:18,648 - INFO - ğŸ“Š Audit tablosu gÃ¼ncellendi (dim_store): 0 issue
+2025-12-29 11:57:18,649 - INFO - ğŸ“‹ dim_store DQ Ã–zeti: Temiz veri
+2025-12-29 11:57:18,774 - INFO - âœ… Full load tamamlandÄ±: dim_date (366 satÄ±r, 0.12 sn)
+2025-12-29 11:57:18,960 - INFO - ğŸ“Š Audit log eklendi â†’ dim_date | SUCCESS | run_id=123 | 0.13 sn
+2025-12-29 11:57:18,963 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: dim_date
+2025-12-29 11:57:18,968 - INFO - âœ… dim_date tablosu DQ testinden geÃ§ti (boÅŸ hata yok).
+2025-12-29 11:57:19,052 - INFO - âœ… DQ Issues gÃ¼ncellendi | run_id=123 | 0 issue
+2025-12-29 11:57:19,054 - INFO - ğŸ“Š Audit tablosu gÃ¼ncellendi (dim_date): 0 issue
+2025-12-29 11:57:19,054 - INFO - ğŸ“‹ dim_date DQ Ã–zeti: Temiz veri
+2025-12-29 11:57:19,268 - INFO - Yeni kayÄ±t bulunamadÄ±: fact_sale
+2025-12-29 11:57:19,269 - INFO - âœ… Incremental yÃ¼kleme tamamlandÄ± â†’ fact_sale (0.21 sn)
+2025-12-29 11:57:19,480 - INFO - ğŸ“Š Audit log eklendi â†’ fact_sale | SUCCESS | run_id=124 | 0.21 sn
+2025-12-29 11:57:19,483 - INFO - ğŸ” DQ kontrolÃ¼ baÅŸlatÄ±ldÄ±: fact_sale
+2025-12-29 11:57:19,485 - WARNING - 1000 boÅŸ deÄŸer bulundu (fact_sale)
+2025-12-29 11:57:19,498 - INFO - âŒ 1000 kayÄ±t reject dosyasÄ±na kaydedildi: data/rejects/rejects_fact_sale_20251229_115719.csv
+2025-12-29 11:57:20,116 - INFO - ğŸš« 1000 kayÄ±t reject edildi â†’ fact_sale
+2025-12-29 11:57:20,299 - INFO - âœ… DQ Issues gÃ¼ncellendi | run_id=124 | 1000 issue
+2025-12-29 11:57:20,301 - INFO - ğŸ“Š Audit tablosu gÃ¼ncellendi (fact_sale): 1000 issue
+2025-12-29 11:57:20,301 - INFO - ğŸ“‹ fact_sale DQ Ã–zeti: 1000 null deÄŸer
+2025-12-29 11:57:20,302 - INFO - ETL sÃ¼reci baÅŸarÄ±yla tamamlandÄ±.
+2025-12-29 11:57:20,303 - INFO - ETL pipeline tamamlandÄ± (7.96 sn).

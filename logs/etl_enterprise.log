@@ -1,0 +1,65 @@
+2025-12-26 15:38:34,867 - INFO - ETL süreci başlatıldı.
+2025-12-26 15:38:35,032 - INFO - ✅ Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 15:38:35,085 - INFO - 📂 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 15:38:35,115 - INFO - ✅ CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 15:38:35,115 - INFO - 📂 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 15:38:38,584 - INFO - ✅ CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 15:38:38,585 - INFO - 📂 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 15:38:38,727 - INFO - ✅ CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 15:38:38,728 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 15:38:38,773 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 15:38:38,774 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 15:38:38,779 - INFO - ✅ 1000 müşteri kaydı oluşturuldu.
+2025-12-26 15:38:38,780 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 15:38:38,834 - INFO - ✅ 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 15:38:38,835 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 15:38:39,093 - INFO - ✅ 60 mağaza kaydı oluşturuldu.
+2025-12-26 15:38:39,094 - INFO - Transform: fact_sale hazırlanıyor...
+2025-12-26 15:38:39,109 - INFO - ✅ 1000 satış kaydı dönüştürüldü (fact_sale).
+2025-12-26 15:38:39,254 - INFO - ✅ Full load tamamlandı: dim_customer (1000 satır, 0.14 sn)
+2025-12-26 15:38:39,444 - INFO - 📊 Audit log eklendi: dim_customer | SUCCESS | 0.15 sn | run_id=64
+2025-12-26 15:38:39,447 - INFO - 🔍 Data Quality Kontrolü Başlatıldı: dim_customer
+2025-12-26 15:38:39,450 - INFO - ✅ dim_customer verisi Data Quality testinden geçti.
+2025-12-26 15:38:39,632 - INFO - ✅ DQ Issues güncellendi | run_id=64 | dq_issues=0
+2025-12-26 15:38:39,636 - INFO - dim_customer için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:40,106 - INFO - ✅ Full load tamamlandı: dim_product (15300 satır, 0.47 sn)
+2025-12-26 15:38:40,189 - INFO - 📊 Audit log eklendi: dim_product | SUCCESS | 0.47 sn | run_id=65
+2025-12-26 15:38:40,191 - INFO - 🔍 Data Quality Kontrolü Başlatıldı: dim_product
+2025-12-26 15:38:40,195 - INFO - ✅ dim_product verisi Data Quality testinden geçti.
+2025-12-26 15:38:40,278 - INFO - ✅ DQ Issues güncellendi | run_id=65 | dq_issues=0
+2025-12-26 15:38:40,281 - INFO - dim_product için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:40,390 - INFO - ✅ Full load tamamlandı: dim_store (60 satır, 0.11 sn)
+2025-12-26 15:38:40,584 - INFO - 📊 Audit log eklendi: dim_store | SUCCESS | 0.11 sn | run_id=66
+2025-12-26 15:38:40,586 - INFO - 🔍 Data Quality Kontrolü Başlatıldı: dim_store
+2025-12-26 15:38:40,588 - INFO - ✅ dim_store verisi Data Quality testinden geçti.
+2025-12-26 15:38:40,784 - INFO - ✅ DQ Issues güncellendi | run_id=66 | dq_issues=0
+2025-12-26 15:38:40,787 - INFO - dim_store için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,087 - INFO - ✅ Full load tamamlandı: dim_date (4018 satır, 0.30 sn)
+2025-12-26 15:38:41,268 - INFO - 📊 Audit log eklendi: dim_date | SUCCESS | 0.30 sn | run_id=67
+2025-12-26 15:38:41,271 - INFO - 🔍 Data Quality Kontrolü Başlatıldı: dim_date
+2025-12-26 15:38:41,273 - INFO - ✅ dim_date verisi Data Quality testinden geçti.
+2025-12-26 15:38:41,356 - INFO - ✅ DQ Issues güncellendi | run_id=67 | dq_issues=0
+2025-12-26 15:38:41,359 - INFO - dim_date için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,534 - INFO - 📊 Audit log eklendi: fact_sale | SUCCESS | 0.10 sn | run_id=68
+2025-12-26 15:38:41,537 - INFO - 🔍 Data Quality Kontrolü Başlatıldı: fact_sale
+2025-12-26 15:38:41,540 - INFO - ✅ fact_sale verisi Data Quality testinden geçti.
+2025-12-26 15:38:41,724 - INFO - ✅ DQ Issues güncellendi | run_id=68 | dq_issues=0
+2025-12-26 15:38:41,728 - INFO - fact_sale için DQ Issues 0 olarak audit tablosuna işlendi.
+2025-12-26 15:38:41,729 - INFO - ETL süreci başarıyla tamamlandı.
+2025-12-26 16:42:46,332 - INFO - ETL süreci başlatıldı.
+2025-12-26 16:42:46,589 - INFO - ✅ Audit tablosu kontrol edildi / güncellendi.
+2025-12-26 16:42:46,653 - INFO - 📂 data/raw/retail_sales_dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:42:46,689 - INFO - ✅ CSV veri başarıyla okundu. Toplam 1000 satır.
+2025-12-26 16:42:46,690 - INFO - 📂 data/raw/Retail_Transactions_Dataset.csv dosyasından veri okunuyor...
+2025-12-26 16:42:50,402 - INFO - ✅ CSV veri başarıyla okundu. Toplam 1000000 satır.
+2025-12-26 16:42:50,402 - INFO - 📂 data/raw/scanner_data.csv dosyasından veri okunuyor...
+2025-12-26 16:42:50,560 - INFO - ✅ CSV veri başarıyla okundu. Toplam 131706 satır.
+2025-12-26 16:42:50,560 - INFO - Transform: Dim_Date tablosu oluşturuluyor...
+2025-12-26 16:42:50,605 - INFO - Transform: Dim_Date tablosu oluşturuldu (4018 satır).
+2025-12-26 16:42:50,606 - INFO - Transform: dim_customer hazırlanıyor...
+2025-12-26 16:42:50,621 - INFO - ✅ 1000 müşteri kaydı oluşturuldu.
+2025-12-26 16:42:50,622 - INFO - Transform: dim_product hazırlanıyor...
+2025-12-26 16:42:50,674 - INFO - ✅ 15300 ürün kaydı hazırlandı (dim_product).
+2025-12-26 16:42:50,674 - INFO - Transform: dim_store hazırlanıyor...
+2025-12-26 16:42:50,988 - INFO - ✅ 60 mağaza kaydı oluşturuldu.
+2025-12-26 16:42:50,988 - INFO - Transform: fact_sale hazırlanıyor...

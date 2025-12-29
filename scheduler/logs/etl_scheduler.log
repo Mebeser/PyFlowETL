@@ -1,0 +1,178 @@
+2025-12-26 16:08:44,153 - INFO - Scheduler baþlatýldý. ETL her gün saat 09:00'da çalýþacak.
+2025-12-26 16:09:18,869 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:10:03,301 - INFO - Scheduler baþlatýldý. ETL her gün saat 09:00'da çalýþacak.
+2025-12-26 16:10:12,274 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:10:22,296 - INFO - Scheduler baþlatýldý. ETL her gün saat 09:00'da çalýþacak.
+2025-12-26 16:15:22,381 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:15:22,492 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:20:22,599 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:20:22,738 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:25:22,817 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:25:22,979 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:30:23,097 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:30:23,231 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:35:23,317 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:35:23,444 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:40:23,512 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:40:23,635 - ERROR - \u274c ETL süreci hata ile sonlandý: python: can't open file 'C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\scheduler\main.py': [Errno 2] No such file or directory
+
+2025-12-26 16:40:39,243 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:49:28,470 - INFO - Scheduler baþlatýldý. ETL her gün saat 09:00'da çalýþacak.
+2025-12-26 16:49:28,471 - INFO - \U0001f680 ETL süreci baþlatýlýyor...
+2025-12-26 16:49:29,715 - ERROR - \u274c ETL hata kodu 1: C:\Anaconda3\lib\site-packages\pandas\core\computation\expressions.py:21: UserWarning: Pandas requires version '2.8.4' or newer of 'numexpr' (version '2.7.3' currently installed).
+  from pandas.core.computation.check import NUMEXPR_INSTALLED
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 84, in <module>
+    print(f"\n\u23f1  ETL baþlatýldý: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u23f1' in position 2: character maps to <undefined>
+
+2025-12-26 16:54:21,966 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:54:26,886 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 16:54:26,887 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 16:54:28,105 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 84, in <module>
+    print(f"\n\u23f1  ETL baï¿½latï¿½ldï¿½: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u23f1' in position 2: character maps to <undefined>
+
+2025-12-26 16:54:33,292 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:54:43,608 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 16:54:43,608 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 16:54:44,728 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 84, in <module>
+    print(f"\n\u23f1  ETL baï¿½latï¿½ldï¿½: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u23f1' in position 2: character maps to <undefined>
+
+2025-12-26 16:55:18,213 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 16:59:34,423 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 16:59:34,423 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 16:59:35,618 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 85, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 28, in run_etl
+    print("\U0001f680 Kaggle ETL sï¿½reci baï¿½latï¿½lï¿½yor...")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f680' in position 0: character maps to <undefined>
+
+2025-12-26 17:00:05,525 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:00:08,776 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:00:08,776 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:00:10,200 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 85, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 35, in run_etl
+    print("\U0001f4e5 Veriler okunuyor...")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4e5' in position 0: character maps to <undefined>
+
+2025-12-26 17:03:53,979 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:04:01,182 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:04:01,182 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:04:02,700 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\extractors\csv_extractor.py", line 40, in extract_csv_data
+    print(f"\u2705 Veri baï¿½arï¿½yla okundu ({len(df)} satï¿½r, ayraï¿½='{sep}')")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 86, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 37, in run_etl
+    retail_sales_df = extract_csv_data("data/raw/retail_sales_dataset.csv")
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\extractors\csv_extractor.py", line 45, in extract_csv_data
+    print(f"\u274c CSV extract hatasï¿½ ({file_path}): {e}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-12-26 17:08:08,628 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:08:11,273 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:08:11,273 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:08:16,151 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 86, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 40, in run_etl
+    date_df = create_date_dimension()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\transformers\date_transformer.py", line 28, in create_date_dimension
+    print("\u2705 Dim Date tablosu oluï¿½turuldu.")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+2025-12-26 17:08:43,238 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:08:46,215 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:08:46,216 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:08:51,252 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 86, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 44, in run_etl
+    dim_customer = transform_customers(retail_sales_df)
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\transformers\sales_transformer.py", line 42, in transform_customers
+    print(f"\u2705 dim_customer oluï¿½turuldu ({len(df)} kayï¿½t).")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+2025-12-26 17:09:34,149 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:09:37,066 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:09:37,067 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:09:42,756 - ERROR - ETL hata kodu 1: Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\loaders\data_loader.py", line 72, in load_to_postgres
+    print(f"\u2705 {table_name} full load tamamlandï¿½ ({len(df)} satï¿½r) [{duration:.2f} sn]")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 58, in run_etl
+    load_to_postgres(df, table_name=table, primary_key=pk)
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\loaders\data_loader.py", line 77, in load_to_postgres
+    print(f"\u274c Load hatasï¿½ ({table_name}): {e}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\quality\audit_logger.py", line 118, in log_table_status
+    print(f"\U0001f4ca Audit log eklendi: {table_name} | {status} | run_id={run_id}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f4ca' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 86, in <module>
+    run_etl()
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\main.py", line 62, in run_etl
+    log_table_status(table, 0, start, datetime.now(), "FAILED", str(e))
+  File "C:\Users\Meric\Desktop\ETL_Senior\PyFlowETL_v3_pre_clean\quality\audit_logger.py", line 123, in log_table_status
+    print(f"\u274c Audit log insert hatasï¿½ ({table_name}): {e}")
+  File "C:\Anaconda3\lib\encodings\cp1254.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u274c' in position 0: character maps to <undefined>
+
+2025-12-26 17:10:23,342 - WARNING - Scheduler manuel olarak durduruldu.
+2025-12-26 17:10:25,891 - INFO - Scheduler baÅŸlatÄ±ldÄ±. ETL her gÃ¼n saat 09:00'da Ã§alÄ±ÅŸacak.
+2025-12-26 17:10:25,892 - INFO - ETL sÃ¼reci baÅŸlatÄ±lÄ±yor...
+2025-12-26 17:10:33,004 - INFO - ETL sÃ¼reci baÅŸarÄ±yla tamamlandÄ± (7.11 sn)
+2025-12-26 17:10:47,730 - WARNING - Scheduler manuel olarak durduruldu.
